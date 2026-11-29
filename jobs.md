@@ -2,12 +2,12 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-11-29T06:36:02Z
+last_updated: 2026-11-29T20:11:15Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**1251 active remote jobs** as of 2026-11-29.
+**1243 active remote jobs** as of 2026-11-29.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
@@ -254,7 +254,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-10-30
 - **View Job:** https://globalcaribbeans.com/#card-ai-engineer-ii-lupa
 
-## Accounting/Bookkeeping (138 open roles)
+## Accounting/Bookkeeping (136 open roles)
 
 ### Staff Accountant
 - **Company:** Hire With Near
@@ -1210,20 +1210,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-03
 - **View Job:** https://globalcaribbeans.com/#card-real-estate-fp-a-analyst-multifamily-bruntwork
 
-### Revenue Cycle Management Specialist (Elation)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-10-30
-- **View Job:** https://globalcaribbeans.com/#card-revenue-cycle-management-specialist-elation-bruntwork
-
-### Property Accountant – Multi-Property Bookkeeping & Bank Reconciliation
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-10-30
-- **View Job:** https://globalcaribbeans.com/#card-property-accountant-multi-property-bookkeeping-bank-reconciliation-bruntwork
-
 ## Admin (68 open roles)
 
 ### Admin Assistant (Aesthetics & Skincare)
@@ -1712,7 +1698,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-behavioral-health-clinical-administrative-virtual-assistant-talent-bridging
 
-## Customer support (66 open roles)
+## Customer support (65 open roles)
 
 ### Client Experience & Configuration Representative (Zoho Desk, Zoho CRM)
 - **Company:** BruntWork
@@ -2179,15 +2165,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-billing-support-specialist-supabase
 
-### Bilingual (English and French) Customer Service Representative (B2B)
-- **Company:** BruntWork
+## Data/Analytics (30 open roles)
+
+### Senior Data Engineer - Real Estate
+- **Company:** Truelogic Software
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-10-30
-- **View Job:** https://globalcaribbeans.com/#card-bilingual-english-and-french-customer-service-representative-b2b-bruntwork
-
-## Data/Analytics (29 open roles)
+- **Posted:** 2026-11-29
+- **View Job:** https://globalcaribbeans.com/#card-senior-data-engineer-real-estate-truelogic-software
 
 ### Lakehouse Engineer - Remote Work
 - **Company:** BairesDev
@@ -2392,7 +2377,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-revops-systems-administrator-salesforce-hubspot-bruntwork
 
-## Design and Creative (72 open roles)
+## Design and Creative (71 open roles)
 
 ### Textile Designer
 - **Company:** Hired Remoteli
@@ -2890,13 +2875,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Global
 - **Posted:** 2026-11-03
 - **View Job:** https://globalcaribbeans.com/#card-ui-designer-for-motion-represent
-
-### UI/UX Designer (Figma)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-10-30
-- **View Job:** https://globalcaribbeans.com/#card-ui-ux-designer-figma-bruntwork-2
 
 ## IT/Engineering (9 open roles)
 
@@ -4198,7 +4176,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-digital-marketing-manager-gohighlevel-bruntwork
 
-## Operations (127 open roles)
+## Operations (125 open roles)
 
 ### Performance Manager
 - **Company:** Hired Remoteli
@@ -5006,13 +4984,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-09
 - **View Job:** https://globalcaribbeans.com/#card-logistics-operations-coordinator-bruntwork
 
-### Treasury Specialist
-- **Company:** Fresenius Medical Care
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-09
-- **View Job:** https://globalcaribbeans.com/#card-treasury-specialist-fresenius-medical-care
-
 ### Remote Operations Manager (Finance & Operations)
 - **Company:** Jumpstart Go
 - **Salary:** $52,000 – $62,400 / year
@@ -5091,13 +5062,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Remote
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-partner-operations-manager-mecka
-
-### Tax Operations & Workflow Coordinator
-- **Company:** Somewhere
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-10-30
-- **View Job:** https://globalcaribbeans.com/#card-tax-operations-workflow-coordinator-somewhere
 
 ## Other (169 open roles)
 
@@ -6818,7 +6782,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-05
 - **View Job:** https://globalcaribbeans.com/#card-senior-full-cycle-recruiter-near
 
-## Sales (156 open roles)
+## Sales (155 open roles)
+
+### Appointment Setter (Medical & Dental Software)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-11-29
+- **View Job:** https://globalcaribbeans.com/#card-appointment-setter-medical-dental-software-bruntwork
 
 ### Sales Development Specialist
 - **Company:** Hire With Near
@@ -7186,13 +7157,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-20
 - **View Job:** https://globalcaribbeans.com/#card-b2b-outbound-telesales-specialist-uk-market-bruntwork
-
-### Outbound Appointment Setter (Video & Podcast Studio)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-20
-- **View Job:** https://globalcaribbeans.com/#card-outbound-appointment-setter-video-podcast-studio-bruntwork
 
 ### Account Manager (IT Support)
 - **Company:** BruntWork
@@ -7918,14 +7882,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-10-30
 - **View Job:** https://globalcaribbeans.com/#card-global-discovery-specialist-somewhere
 
-### Sales Development Representative (GoHighLevel)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-10-30
-- **View Job:** https://globalcaribbeans.com/#card-sales-development-representative-gohighlevel-bruntwork
-
-## Software Development (135 open roles)
+## Software Development (133 open roles)
 
 ### Semi Sr. - QA Engineer (Data) – E-Learning
 - **Company:** Truelogic
@@ -8857,17 +8814,3 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Global
 - **Posted:** 2026-10-31
 - **View Job:** https://globalcaribbeans.com/#card-software-engineer-ai-tooling-infrastructure-supabase
-
-### Senior Product Builder - Hub
-- **Company:** Camunda
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-10-30
-- **View Job:** https://globalcaribbeans.com/#card-senior-product-builder-hub-camunda
-
-### Mid-Level DevOps Engineer - Global Strategy Consultancy
-- **Company:** Truelogic
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-10-30
-- **View Job:** https://globalcaribbeans.com/#card-mid-level-devops-engineer-global-strategy-consultancy-truelogic
