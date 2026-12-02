@@ -2,25 +2,32 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-01T01:31:08Z
+last_updated: 2026-12-02T01:45:18Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**1243 active remote jobs** as of 2026-12-01.
+**1233 active remote jobs** as of 2026-12-02.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
 ---
 
-## AI and Automation (34 open roles)
+## AI and Automation (29 open roles)
 
-### Automation Specialist
+### Marketing Automation Specialist
 - **Company:** Virtual Latinos
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-30
-- **View Job:** https://globalcaribbeans.com/#card-automation-specialist-virtual-latinos
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-marketing-automation-specialist-virtual-latinos
+
+### Data Labelling & Image Tagging Assistant
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-data-labelling-image-tagging-assistant-bruntwork
 
 ### AI Engineer (RAG) - Remote Work
 - **Company:** BairesDev
@@ -50,20 +57,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-senior-ai-engineer-python-llms-remote-work-bairesdev-2
 
-### Brazilian Subject Matter Expert in TV & Movies
-- **Company:** Welo Data
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-brazilian-subject-matter-expert-in-tv-movies-welo-data
-
-### Brazilian Subject Matter Expert in Fashion & Style
-- **Company:** Welo Data
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-brazilian-subject-matter-expert-in-fashion-style-welo-data
-
 ### Brazilian Subject Matter Expert in Home & Garden
 - **Company:** Welo Data
 - **Salary:** Not Disclosed
@@ -85,13 +78,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-content-moderator-part-time-freelance-everai
 
-### AI Engineer - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-ai-engineer-remote-work-bairesdev
-
 ### AI Automation & Workflow Specialist
 - **Company:** Talent Bridging
 - **Salary:** Not Disclosed
@@ -99,26 +85,12 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-ai-automation-workflow-specialist-talent-bridging
 
-### AI Solutions Specialist | Scale Army
-- **Company:** Scale Army
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-24
-- **View Job:** https://globalcaribbeans.com/#card-ai-solutions-specialist-scale-army-scale-army
-
 ### Demand Generation Manager
 - **Company:** Athyna
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-24
 - **View Job:** https://globalcaribbeans.com/#card-demand-generation-manager-athyna
-
-### Senior Agentic AI Engineer - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-24
-- **View Job:** https://globalcaribbeans.com/#card-senior-agentic-ai-engineer-remote-work-bairesdev
 
 ### Lead Full-Stack AI Engineer (Python/Typescript) - Advertising
 - **Company:** Truelogic
@@ -184,13 +156,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-11
 - **View Job:** https://globalcaribbeans.com/#card-n8n-automation-specialist-future-opportunities-sagan-recruitment
 
-### Senior GoHighLevel Specialist (Home Services)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-10
-- **View Job:** https://globalcaribbeans.com/#card-senior-gohighlevel-specialist-home-services-bruntwork
-
 ### Senior AI Content Specialist
 - **Company:** Social Discovery Group
 - **Salary:** Not Disclosed
@@ -254,7 +219,78 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-03
 - **View Job:** https://globalcaribbeans.com/#card-staff-ai-engineer-moxielash
 
-## Accounting/Bookkeeping (132 open roles)
+## Accounting/Bookkeeping (137 open roles)
+
+### Bookkeeper
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-bruntwork-4
+
+### Senior Associate, Strategic Finance & Controllership
+- **Company:** Mappa
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-associate-strategic-finance-controllership-mappa-3
+
+### Executive Assistant and Bookkeeper (QuickBooks)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-and-bookkeeper-quickbooks-bruntwork
+
+### Fractional CFO (SaaS)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-fractional-cfo-saas-bruntwork
+
+### Accounts Receivable Specialist & Office Manager
+- **Company:** Somewhere
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Bilingual:** English/Spanish required
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-accounts-receivable-specialist-office-manager-somewhere
+
+### Bookkeeper
+- **Company:** Hire With Near
+- **Salary:** $2,200 – $2,500 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-hire-with-near-2
+
+### Bookkeeper
+- **Company:** Near
+- **Salary:** $2,200 – $2,500 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-near-2
+
+### Business Administrator & Bookkeeper
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-business-administrator-bookkeeper-bruntwork-2
+
+### QuickBooks Online Bookkeeper and Marketing Support Coordinator
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-quickbooks-online-bookkeeper-and-marketing-support-coordinator-bruntwork
+
+### Bookkeeper (QuickBooks/Xero)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-quickbooks-xero-bruntwork
 
 ### Inventory Accountant (CPG Industry)
 - **Company:** BruntWork
@@ -270,13 +306,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-ap-ar-analyst-hire-with-near
 
-### Senior Associate, Strategic Finance & Controllership
-- **Company:** Mappa
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-30
-- **View Job:** https://globalcaribbeans.com/#card-senior-associate-strategic-finance-controllership-mappa-2
-
 ### Accounts & Administration Assistant
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -290,13 +319,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-bookkeeper-xero-bruntwork-5
-
-### Staff Accountant
-- **Company:** Hire With Near
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-28
-- **View Job:** https://globalcaribbeans.com/#card-staff-accountant-hire-with-near-2
 
 ### Accountant and Bookkeeper (Xero)
 - **Company:** BruntWork
@@ -669,13 +691,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-17
 - **View Job:** https://globalcaribbeans.com/#card-financial-analyst-somewhere
-
-### Legal Billing & Collections Specialist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-17
-- **View Job:** https://globalcaribbeans.com/#card-legal-billing-collections-specialist-bruntwork
 
 ### Finance Manager (Xero)
 - **Company:** BruntWork
@@ -1146,26 +1161,12 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-05
 - **View Job:** https://globalcaribbeans.com/#card-bookkeeper-quickbooks-online-talent-bridging
 
-### Controller
-- **Company:** Hire With Near
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-04
-- **View Job:** https://globalcaribbeans.com/#card-controller-hire-with-near
-
 ### Bookkeeper (QuickBooks Online)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-04
 - **View Job:** https://globalcaribbeans.com/#card-bookkeeper-quickbooks-online-bruntwork-4
-
-### Fractional CFO
-- **Company:** KittySpout
-- **Salary:** $7,000 – $10,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-04
-- **View Job:** https://globalcaribbeans.com/#card-fractional-cfo-kittyspout
 
 ### Field Service Billing Specialist (FSM)
 - **Company:** BruntWork
@@ -1182,6 +1183,41 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **View Job:** https://globalcaribbeans.com/#card-real-estate-fp-a-analyst-multifamily-bruntwork
 
 ## Admin (72 open roles)
+
+### Executive Administrative Assistant (CEO Support)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-executive-administrative-assistant-ceo-support-bruntwork
+
+### Personal Assistant & Talent Bookings Coordinator
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-personal-assistant-talent-bookings-coordinator-bruntwork
+
+### Executive Assistant - Remote Work
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-remote-work-bairesdev-2
+
+### Executive Assistant – Special Projects Coordinator
+- **Company:** Talent Bridging
+- **Salary:** Not Disclosed
+- **Location:** Remote
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-special-projects-coordinator-talent-bridging-2
+
+### Executive Assistant
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-bruntwork-5
 
 ### Pharmacy Assistant (Prescription Data Entry)
 - **Company:** BruntWork
@@ -1238,13 +1274,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-client-deliverables-administrative-coordinator-real-estate-media-bruntwork
-
-### Executive Assistant – Senior Leadership Support
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-senior-leadership-support-bruntwork
 
 ### Administrative Virtual Assistant
 - **Company:** Talent Bridging
@@ -1431,13 +1460,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-19
 - **View Job:** https://globalcaribbeans.com/#card-executive-assistant-real-estate-medical-bruntwork
-
-### Executive Assistant (Non-Profit Programs)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-non-profit-programs-bruntwork
 
 ### Admin Assistant (Healthcare)
 - **Company:** BruntWork
@@ -1630,22 +1652,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-11
 - **View Job:** https://globalcaribbeans.com/#card-bilingual-customer-support-administrative-assistant-sagan-recruitment
 
-### Spanish Bilingual Medical Receptionist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-spanish-bilingual-medical-receptionist-bruntwork-2
-
-### Spanish Bilingual Medical Receptionist (Zoho CRM)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-spanish-bilingual-medical-receptionist-zoho-crm-bruntwork
-
 ### Administrative Assistant (Floral Design)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -1690,14 +1696,28 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-03
 - **View Job:** https://globalcaribbeans.com/#card-bilingual-tax-executive-assistant-taxdome-drake-tax-bruntwork
 
-### Behavioral Health Clinical Administrative Virtual Assistant
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-02
-- **View Job:** https://globalcaribbeans.com/#card-behavioral-health-clinical-administrative-virtual-assistant-talent-bridging
-
 ## Customer support (72 open roles)
+
+### Technical Support Specialist
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-technical-support-specialist-bruntwork
+
+### Customer Service Agent (Gorgias, Aircall)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-customer-service-agent-gorgias-aircall-bruntwork
+
+### Customer Support Representative (Luxury Watches)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-customer-support-representative-luxury-watches-bruntwork
 
 ### Customer Service Representative and Sales
 - **Company:** BruntWork
@@ -1791,13 +1811,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-client-experience-configuration-representative-zoho-desk-zoho-crm-bruntwork
 
-### Customer Success Manager
-- **Company:** Remote Leverage
-- **Salary:** $1,400 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-27
-- **View Job:** https://globalcaribbeans.com/#card-customer-success-manager-remote-leverage-5
-
 ### IT Helpdesk Support Specialist (ManageEngine)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -1889,13 +1902,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-20
 - **View Job:** https://globalcaribbeans.com/#card-inbound-customer-support-representative-bruntwork
-
-### Customer Service Representative (Swim School)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-representative-swim-school-bruntwork
 
 ### Outbound Sales and Customer Support Representative (Music Education)
 - **Company:** BruntWork
@@ -2125,14 +2131,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-11
 - **View Job:** https://globalcaribbeans.com/#card-customer-service-associate-sagan-recruitment
 
-### Bilingual Customer Service Representative
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-bilingual-customer-service-representative-bruntwork-3
-
 ### Dispatcher and Customer Service Agent (Garage Door Services)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -2212,7 +2210,21 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-billing-support-specialist-supabase
 
-## Data/Analytics (25 open roles)
+## Data/Analytics (27 open roles)
+
+### Senior Data Engineer - Real Estate
+- **Company:** Truelogic
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-data-engineer-real-estate-truelogic
+
+### Data Scientist (Hive) - Remote Work
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-data-scientist-hive-remote-work-bairesdev-2
 
 ### Data Services Import Analyst
 - **Company:** Cloudbeds
@@ -2389,7 +2401,35 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-revops-systems-administrator-salesforce-hubspot-bruntwork
 
-## Design and Creative (73 open roles)
+## Design and Creative (72 open roles)
+
+### Product Designer (Hardlines - lighting, wall art, home decor, and storage & organization)
+- **Company:** Hired Remoteli
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-product-designer-hardlines-lighting-wall-art-home-decor-and-storage-organization-5
+
+### Tech Pack Designer
+- **Company:** Hired Remoteli
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-tech-pack-designer-hired-remoteli-6
+
+### Licensed Product Designer
+- **Company:** Hired Remoteli
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-licensed-product-designer-hired-remoteli-2
+
+### Graphic Designer
+- **Company:** Remote Leverage
+- **Salary:** $1,400 – $2,500 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-graphic-designer-remote-leverage-9
 
 ### Licensing Coordinator
 - **Company:** Hired Remoteli
@@ -2418,14 +2458,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-senior-ux-ui-product-designer-front-end-development-bruntwork
-
-### Senior Production Designer & Asset Manager
-- **Company:** Mappa
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-30
-- **View Job:** https://globalcaribbeans.com/#card-senior-production-designer-asset-manager-mappa
 
 ### Senior Product Designer - Travel & Hospitality
 - **Company:** Truelogic Software
@@ -2489,20 +2521,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-video-editor-somewhere
-
-### Video Editor (Social Media)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-video-editor-social-media-bruntwork
-
-### Graphic Designer
-- **Company:** Remote Leverage
-- **Salary:** $1,400 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-graphic-designer-remote-leverage-8
 
 ### Senior Designer
 - **Company:** Somewhere
@@ -2665,13 +2683,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-16
 - **View Job:** https://globalcaribbeans.com/#card-video-editor-after-effects-bruntwork
 
-### Graphic Designer
-- **Company:** Hired Remoteli
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-13
-- **View Job:** https://globalcaribbeans.com/#card-graphic-designer-hired-remoteli-2
-
 ### Technical Graphic Designer
 - **Company:** Hired Remoteli
 - **Salary:** Not Disclosed
@@ -2826,13 +2837,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-11
 - **View Job:** https://globalcaribbeans.com/#card-ui-ux-design-lead-figma-bruntwork
 
-### Brand, Packaging & AI Creative Designer
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-brand-packaging-ai-creative-designer-bruntwork
-
 ### Senior Brand & Graphic Designer (Product Data Sheets)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -2954,7 +2958,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-06
 - **View Job:** https://globalcaribbeans.com/#card-it-engineer-elevenlabs
 
-## Legal (8 open roles)
+## Legal (7 open roles)
+
+### Legal Assistant (MyCase)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-legal-assistant-mycase-bruntwork-2
 
 ### Spanish Bilingual Paralegal
 - **Company:** BruntWork
@@ -2970,14 +2981,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-24
 - **View Job:** https://globalcaribbeans.com/#card-legal-assistant-bruntwork
-
-### Bilingual Immigration Paralegal
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-24
-- **View Job:** https://globalcaribbeans.com/#card-bilingual-immigration-paralegal-bruntwork
 
 ### Corporate Counsel, Commercial
 - **Company:** Carrot
@@ -3007,14 +3010,42 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-09
 - **View Job:** https://globalcaribbeans.com/#card-senior-contracts-manager-supabase
 
-### Personal Injury Paralegal
+## Online Marketing (171 open roles)
+
+### Social Media & Digital Marketing Specialist – Menswear
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-06
-- **View Job:** https://globalcaribbeans.com/#card-personal-injury-paralegal-bruntwork
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-social-media-digital-marketing-specialist-menswear-bruntwork
 
-## Online Marketing (175 open roles)
+### Social Media Content & Copy Assistant
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-social-media-content-copy-assistant-bruntwork
+
+### Paid Social Media Specialist (DTC & Seasonal E-Commerce)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-paid-social-media-specialist-dtc-seasonal-e-commerce-bruntwork
+
+### Senior SEO Specialist (Semrush/Ahrefs)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-seo-specialist-semrush-ahrefs-bruntwork
+
+### Website & Digital Performance Specialist (WordPress)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-website-digital-performance-specialist-wordpress-bruntwork
 
 ### Social Media & Marketing Manager
 - **Company:** BruntWork
@@ -3170,13 +3201,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Global
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-junior-creative-strategist-growthub
-
-### Social Media and Marketing Specialist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-social-media-and-marketing-specialist-bruntwork
 
 ### Senior Social Media Marketing Coordinator and Video Editor
 - **Company:** BruntWork
@@ -3538,13 +3562,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-17
 - **View Job:** https://globalcaribbeans.com/#card-social-media-specialist-luxury-fashion-e-commerce-bruntwork
 
-### Social Media Assistant (E-commerce)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-17
-- **View Job:** https://globalcaribbeans.com/#card-social-media-assistant-e-commerce-bruntwork
-
 ### E-commerce Marketing Specialist (Meta Ads, Google Ads & Klaviyo)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -3558,13 +3575,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-16
 - **View Job:** https://globalcaribbeans.com/#card-seo-specialist-somewhere
-
-### Social Media & Digital Marketing Coordinator (GoHighLevel)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-16
-- **View Job:** https://globalcaribbeans.com/#card-social-media-digital-marketing-coordinator-gohighlevel-bruntwork
 
 ### Meta Ads Creator & Social Media Manager
 - **Company:** Talent Bridging
@@ -3594,13 +3604,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-16
 - **View Job:** https://globalcaribbeans.com/#card-sales-booking-coordinator-residential-cleaning-services-bruntwork
-
-### Social Media Specialist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-16
-- **View Job:** https://globalcaribbeans.com/#card-social-media-specialist-bruntwork-4
 
 ### Email Marketing Specialist
 - **Company:** Remotely Talents (client confidential)
@@ -3699,13 +3702,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-12
 - **View Job:** https://globalcaribbeans.com/#card-ai-driven-social-media-manager-scale-army-scale-army
-
-### Social Media & E-Commerce Specialist (Shopify)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-social-media-e-commerce-specialist-shopify-bruntwork
 
 ### Google Ads & Meta Ads Specialist
 - **Company:** BruntWork
@@ -4015,13 +4011,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-11
 - **View Job:** https://globalcaribbeans.com/#card-digital-marketing-coordinator-future-opportunities-sagan-recruitment
 
-### Growth Marketing Lead | Scale Army
-- **Company:** Scale Army
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-growth-marketing-lead-scale-army-scale-army
-
 ### Social Media Content Specialist — Future Opportunities
 - **Company:** Sagan Recruitment
 - **Salary:** $1,500 – $2,000 / month
@@ -4169,13 +4158,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-06
 - **View Job:** https://globalcaribbeans.com/#card-social-media-manager-hire-with-near
 
-### Digital Marketing Specialist (Google Ads)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-06
-- **View Job:** https://globalcaribbeans.com/#card-digital-marketing-specialist-google-ads-bruntwork
-
 ### Social & Paid Media Specialist (Meta Ads)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -4225,13 +4207,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-03
 - **View Job:** https://globalcaribbeans.com/#card-growth-marketing-specialist-hired-remoteli-3
 
-### Marketing Automation & Funnel Specialist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-03
-- **View Job:** https://globalcaribbeans.com/#card-marketing-automation-funnel-specialist-bruntwork
-
 ### SEO & AI Search Manager
 - **Company:** Virtual Latinos
 - **Salary:** Not Disclosed
@@ -4239,14 +4214,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-seo-ai-search-manager-virtual-latinos-3
 
-### Digital Marketing Manager (GoHighLevel)
+## Operations (122 open roles)
+
+### Service Dispatcher (Home Services)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-02
-- **View Job:** https://globalcaribbeans.com/#card-digital-marketing-manager-gohighlevel-bruntwork
-
-## Operations (123 open roles)
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-service-dispatcher-home-services-bruntwork
 
 ### Patient Acquisition and Administrative Support Representative (Healthcare)
 - **Company:** BruntWork
@@ -4551,13 +4526,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Remote
 - **Posted:** 2026-11-19
 - **View Job:** https://globalcaribbeans.com/#card-legal-engineering-counsel-stedi
-
-### Operations Assistant (Project Coordination)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-operations-assistant-project-coordination-bruntwork
 
 ### Property Management Assistant (Rent Manager)
 - **Company:** BruntWork
@@ -5076,13 +5044,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-05
 - **View Job:** https://globalcaribbeans.com/#card-operations-coordinator-quickbooks-online-bruntwork
 
-### Corporate IT Lead
-- **Company:** Latino Legends
-- **Salary:** $35 – $40 / hour
-- **Location:** Global
-- **Posted:** 2026-11-05
-- **View Job:** https://globalcaribbeans.com/#card-corporate-it-lead-latino-legends
-
 ### Marketing Operations Specialist
 - **Company:** Hire With Near
 - **Salary:** $3,000 – $4,000 / month
@@ -5119,14 +5080,64 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-partner-operations-manager-mecka
 
-## Other (170 open roles)
+## Other (165 open roles)
 
-### Senior Writer (PR & Media)
+### Amazon Listing Optimization Specialist
+- **Company:** Virtustant
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-amazon-listing-optimization-specialist-virtustant
+
+### Executive Headhunter - Remote Work
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-executive-headhunter-remote-work-bairesdev
+
+### Content Creator and Influencer Outreach Specialist (TikTok)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-30
-- **View Job:** https://globalcaribbeans.com/#card-senior-writer-pr-media-bruntwork
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-content-creator-and-influencer-outreach-specialist-tiktok-bruntwork
+
+### E-commerce Assistant (Shopify & PhotoRoom)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-e-commerce-assistant-shopify-photoroom-bruntwork
+
+### Sales & Booking Coordinator (Lead Conversion & Customer Care)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-sales-booking-coordinator-lead-conversion-customer-care-bruntwork
+
+### BIM and 3D Rendering Specialist (Revit & AutoCAD)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-bim-and-3d-rendering-specialist-revit-autocad-bruntwork
+
+### Developer Advocate
+- **Company:** ElevenLabs
+- **Salary:** Not Disclosed
+- **Location:** Global
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-developer-advocate-elevenlabs-2
+
+### Haitian Creole Bilingual Patient Enrollment Specialist
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Bilingual:** English/Spanish required
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-haitian-creole-bilingual-patient-enrollment-specialist-bruntwork
 
 ### Tenant Relocation Coordinator (Spanish Bilingual)
 - **Company:** Talent Bridging
@@ -5231,13 +5242,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-property-tax-title-public-records-researcher-bruntwork
 
-### Magento Developer - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-magento-developer-remote-work-bairesdev
-
 ### Outreach and Influencer Coordinator (Beauty & Wellness)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -5253,33 +5257,12 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-outbound-dental-patient-coordinator-bruntwork
 
-### Office Administrator
-- **Company:** Remote Leverage
-- **Salary:** $1,200 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-office-administrator-remote-leverage
-
-### Senior iOS & Swift Engineer - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-senior-ios-swift-engineer-remote-work-bairesdev
-
 ### WordPress Theme & Plugin Developer
 - **Company:** Steward Web Development
 - **Salary:** $57,000 – $67,000 / year
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-wordpress-theme-plugin-developer-steward-web-development
-
-### Junior Editorial Writer (FTC - PTC) - Weekend Focused
-- **Company:** GAMURS Group
-- **Salary:** Not Disclosed
-- **Location:** Remote - Worldwide
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-junior-editorial-writer-ftc-ptc-weekend-focused-gamurs-group
 
 ### Healthcare Intake Coordinator (Spanish Bilingual)
 - **Company:** Talent Bridging
@@ -5295,13 +5278,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Remote
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-head-of-strategic-finance-safetywing
-
-### FPGA Engineer - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-fpga-engineer-remote-work-bairesdev
 
 ### ROS 2 Robotics Engineer (C/C++) - Remote Work | REF#309105
 - **Company:** BairesDev
@@ -5337,13 +5313,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Remote
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-office-coordinator-estimating-assistant-landscaping-sagan-recruitment
-
-### Medical Spa Appointment Scheduling Specialist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-medical-spa-appointment-scheduling-specialist-bruntwork-2
 
 ### Sheet Metal Fabrication Estimator (Bluebeam Revu)
 - **Company:** BruntWork
@@ -5445,13 +5414,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-23
 - **View Job:** https://globalcaribbeans.com/#card-patient-accounts-healthcare-collections-specialist-bruntwork
-
-### Insurance Eligibility Coordinator (Eye Care)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-23
-- **View Job:** https://globalcaribbeans.com/#card-insurance-eligibility-coordinator-eye-care-bruntwork
 
 ### Patient Referral Coordinator (Eye Care)
 - **Company:** BruntWork
@@ -5580,13 +5542,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-19
 - **View Job:** https://globalcaribbeans.com/#card-app-tester-ios-bruntwork
-
-### ABA/BCBA Clinical Documentation and Billing OperationsSpecialist
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-aba-bcba-clinical-documentation-and-billing-operationsspecialist-talent-bridging
 
 ### Technical Sales Engineer (Networking)
 - **Company:** BruntWork
@@ -5749,14 +5704,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-16
 - **View Job:** https://globalcaribbeans.com/#card-earthwork-takeoff-estimator-planswift-bruntwork
-
-### Bilingual Mental Health Intake & Scheduling Specialist (English/Spanish)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-16
-- **View Job:** https://globalcaribbeans.com/#card-bilingual-mental-health-intake-scheduling-specialist-english-spanish-bruntwork
 
 ### Senior Performance Strategist
 - **Company:** Superside
@@ -6110,14 +6057,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-11
 - **View Job:** https://globalcaribbeans.com/#card-tiktok-shop-affiliate-creator-partnerships-specialist-bruntwork
 
-### I don't see a job description provided. Please share the JD so I can write the candidate-facing title.
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-i-don-t-see-a-job-description-provided-please-share-the-jd-so-i-can-write-the-ca
-
 ### Onboarding Coach
 - **Company:** Cloudbeds
 - **Salary:** Not Disclosed
@@ -6241,13 +6180,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-05
 - **View Job:** https://globalcaribbeans.com/#card-ai-content-reviewer-video-annotation-imerit
 
-### Social Security Disability Case Manager (SSA/SSD Claims)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-05
-- **View Job:** https://globalcaribbeans.com/#card-social-security-disability-case-manager-ssa-ssd-claims-bruntwork
-
 ### Global B2B Insurance Partner
 - **Company:** SafetyWing
 - **Salary:** Not Disclosed
@@ -6261,13 +6193,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-05
 - **View Job:** https://globalcaribbeans.com/#card-revenue-engine-lead-ai-somewhere
-
-### Sales Support Representative
-- **Company:** Near
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-04
-- **View Job:** https://globalcaribbeans.com/#card-sales-support-representative-near
 
 ### Senior C++ Engineer - Remote Work | REF#297805
 - **Company:** BairesDev
@@ -6332,7 +6257,56 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-senior-sales-engineer-alpaca-2
 
-## Project Management (46 open roles)
+## Project Management (51 open roles)
+
+### Project Manager - Remote Work
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-project-manager-remote-work-bairesdev
+
+### Senior Project Manager - Remote Work
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-project-manager-remote-work-bairesdev-2
+
+### Senior Product Innovation Manager
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-product-innovation-manager-bruntwork
+
+### Product Manager, Margin & Risk (Prime)
+- **Company:** Alpaca
+- **Salary:** Not Disclosed
+- **Location:** Americas
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-product-manager-margin-risk-prime-alpaca
+
+### Product Manager, Dashboard & Mobile (Prime)
+- **Company:** Alpaca
+- **Salary:** Not Disclosed
+- **Location:** Americas
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-product-manager-dashboard-mobile-prime-alpaca
+
+### Product Manager, Trading (Prime)
+- **Company:** Alpaca
+- **Salary:** Not Disclosed
+- **Location:** Americas
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-product-manager-trading-prime-alpaca
+
+### Product Owner, Xsolla Partner Network
+- **Company:** Xsolla
+- **Salary:** $90,000 – $125,000 / year
+- **Location:** Global
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-product-owner-xsolla-partner-network-xsolla-2
 
 ### Operations and Project Coordinator (Simpro)
 - **Company:** BruntWork
@@ -6628,13 +6602,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-04
 - **View Job:** https://globalcaribbeans.com/#card-head-of-creative-services-toast
 
-### Project Manager
-- **Company:** Athyna
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-02
-- **View Job:** https://globalcaribbeans.com/#card-project-manager-athyna
-
 ### Business Analyst / Project Manager
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -6649,21 +6616,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-product-owner-customer-experience-social-discovery-group
 
-### Forward Deployed Engineer (AI & Business Transformation) – Technology & Creative Network
-- **Company:** Truelogic
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-01
-- **View Job:** https://globalcaribbeans.com/#card-forward-deployed-engineer-ai-business-transformation-technology-creative-network
-
 ## Recruiting (23 open roles)
 
-### Recruiter
-- **Company:** Mappa
+### IT Recruiter - Remote Work
+- **Company:** BairesDev
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-30
-- **View Job:** https://globalcaribbeans.com/#card-recruiter-mappa
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-it-recruiter-remote-work-bairesdev-4
 
 ### Sr. Recruiter
 - **Company:** Growthub
@@ -6821,7 +6781,56 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-05
 - **View Job:** https://globalcaribbeans.com/#card-senior-full-cycle-recruiter-near
 
-## Sales (159 open roles)
+## Sales (162 open roles)
+
+### Outbound Sales Representative (Unclaimed Funds Recovery)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-outbound-sales-representative-unclaimed-funds-recovery-bruntwork
+
+### Business Development Representative (BDR - IT)
+- **Company:** Hire With Near
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-business-development-representative-bdr-it-hire-with-near
+
+### Appointment Setter
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-appointment-setter-bruntwork-11
+
+### Participant Onboarding Specialist and Sales Representative
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-participant-onboarding-specialist-and-sales-representative-bruntwork
+
+### Senior Enterprise Account Executive (Salesforce)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-enterprise-account-executive-salesforce-bruntwork
+
+### Outbound B2B Telesales Representative
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-outbound-b2b-telesales-representative-bruntwork
+
+### Appointment Setter (GoHighLevel CRM)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-appointment-setter-gohighlevel-crm-bruntwork
 
 ### Sales Development Representative (HubSpot)
 - **Company:** BruntWork
@@ -7040,13 +7049,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-sales-development-representative-lumber-distribution-bruntwork
-
-### Outbound Appointment Setter (Real Estate | Cold Calling)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-outbound-appointment-setter-real-estate-cold-calling-bruntwork
 
 ### Cold Caller (Real Estate)
 - **Company:** BruntWork
@@ -7494,13 +7496,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-16
 - **View Job:** https://globalcaribbeans.com/#card-b2b-appointment-setter-bruntwork-2
 
-### Collections and Leasing Coordinator (Property Management)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-16
-- **View Job:** https://globalcaribbeans.com/#card-collections-and-leasing-coordinator-property-management-bruntwork
-
 ### Sales Specialist
 - **Company:** WorkBetterNow
 - **Salary:** $1,340 / month
@@ -7797,13 +7792,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-09
 - **View Job:** https://globalcaribbeans.com/#card-cold-caller-parcel-shipping-delivery-bruntwork
 
-### B2B Lead Generation Specialist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-09
-- **View Job:** https://globalcaribbeans.com/#card-b2b-lead-generation-specialist-bruntwork-3
-
 ### Telesales Representative (Healthcare Software)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -7854,13 +7842,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Bilingual:** English/Spanish required
 - **Posted:** 2026-11-06
 - **View Job:** https://globalcaribbeans.com/#card-sales-development-representative-constructor
-
-### Senior Appointment Setter
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-05
-- **View Job:** https://globalcaribbeans.com/#card-senior-appointment-setter-bruntwork
 
 ### BDR
 - **Company:** Near
@@ -7948,7 +7929,91 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-cold-caller-somewhere
 
-## Software Development (124 open roles)
+## Software Development (116 open roles)
+
+### Senior Software Engineer, AI Agents
+- **Company:** Mappa
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-software-engineer-ai-agents-mappa-2
+
+### Staffing Solution Architect - Remote Work
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-staffing-solution-architect-remote-work-bairesdev-5
+
+### Full Stack Engineer - Remote work | REF#309402
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-full-stack-engineer-remote-work-ref-309402-bairesdev
+
+### Backend Developer (Ruby on Rails & GCP) - Remote Work | REF#309461
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-backend-developer-ruby-on-rails-gcp-remote-work-ref-309461-bairesdev
+
+### Senior Software Engineer (Python) - Remote Work | REF#311452
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-software-engineer-python-remote-work-ref-311452-bairesdev
+
+### Senior Elixir Engineer - Remote Work | REF#295359
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-elixir-engineer-remote-work-ref-295359-bairesdev-2
+
+### Senior QA Automation Engineer - Real Estate
+- **Company:** Truelogic
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-qa-automation-engineer-real-estate-truelogic
+
+### Database Engineer (Ops) - Remote Work
+- **Company:** BairesDev
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-database-engineer-ops-remote-work-bairesdev
+
+### Senior Backend Developer (PostgreSQL & AWS)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-backend-developer-postgresql-aws-bruntwork
+
+### Senior SecOps Engineer
+- **Company:** Lido
+- **Salary:** Not Disclosed
+- **Location:** Worldwide
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-senior-secops-engineer-lido
+
+### Full Stack Developer
+- **Company:** Remote Leverage
+- **Salary:** $2,000 – $3,500 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-full-stack-developer-remote-leverage-8
+
+### WordPress & WooCommerce Web Developer
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-01
+- **View Job:** https://globalcaribbeans.com/#card-wordpress-woocommerce-web-developer-bruntwork
 
 ### Senior Java Engineer - Remote Work
 - **Company:** BairesDev
@@ -7985,13 +8050,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-mid-level-cloud-engineer-gcp-terraform-remote-work-bairesdev
 
-### Senior Software Engineer, AI Agents
-- **Company:** Mappa
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-30
-- **View Job:** https://globalcaribbeans.com/#card-senior-software-engineer-ai-agents-mappa
-
 ### Frontend Developer (React) - Remote Work
 - **Company:** BairesDev
 - **Salary:** Not Disclosed
@@ -8013,33 +8071,12 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-senior-full-stack-engineer-react-next-js-media-production-truelogic-software
 
-### Semi Sr. - QA Engineer (Data) – E-Learning
-- **Company:** Truelogic
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-27
-- **View Job:** https://globalcaribbeans.com/#card-semi-sr-qa-engineer-data-e-learning-truelogic
-
 ### Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate
 - **Company:** Truelogic
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-senior-full-stack-engineer-react-node-backend-focused-real-estate-truelogic
-
-### Junior WordPress Developer - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-27
-- **View Job:** https://globalcaribbeans.com/#card-junior-wordpress-developer-remote-work-bairesdev
-
-### Staff Software Engineer (Node.js, AWS) - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-staff-software-engineer-node-js-aws-remote-work-bairesdev
 
 ### Senior Software Engineer (Python) - Remote Work
 - **Company:** BairesDev
@@ -8055,26 +8092,12 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-quality-engineer-software-industry-truelogic
 
-### NetSuite Solution Architect - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-netsuite-solution-architect-remote-work-bairesdev
-
 ### Senior Full Stack Developer (AI & Security)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-senior-full-stack-developer-ai-security-bruntwork
-
-### Engineering Manager - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-engineering-manager-remote-work-bairesdev-3
 
 ### Engineering Productivity Engineer
 - **Company:** Supabase
@@ -8097,13 +8120,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-ai-software-engineer-scale-army-scale-army
 
-### AI Full-stack Engineer (Next + Python) - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-ai-full-stack-engineer-next-python-remote-work-bairesdev-3
-
 ### Junior/Semi-Senior Back-End Engineer (.NET) - IT Solutions
 - **Company:** Truelogic
 - **Salary:** Not Disclosed
@@ -8124,20 +8140,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Remote
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-full-stack-developer-ai-assisted-development-talent-bridging
-
-### Semi Senior iOS Developer - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-semi-senior-ios-developer-remote-work-bairesdev-2
-
-### DevOps Engineer - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-devops-engineer-remote-work-bairesdev-2
 
 ### Product Security Engineer
 - **Company:** Supabase
@@ -8244,13 +8246,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-23
 - **View Job:** https://globalcaribbeans.com/#card-web-developer-website-design-shopify-wordpress-bruntwork
 
-### Cloud Engineer (GCP) - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-23
-- **View Job:** https://globalcaribbeans.com/#card-cloud-engineer-gcp-remote-work-bairesdev
-
 ### Senior Backend Software Engineer | Scale Army
 - **Company:** Scale Army
 - **Salary:** Not Disclosed
@@ -8264,41 +8259,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Americas
 - **Posted:** 2026-11-23
 - **View Job:** https://globalcaribbeans.com/#card-digital-assets-security-engineer-alpaca
-
-### Full Stack Engineer (Java) - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-23
-- **View Job:** https://globalcaribbeans.com/#card-full-stack-engineer-java-remote-work-bairesdev
-
-### Full Stack Developer (ReactJS + .NET) - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-23
-- **View Job:** https://globalcaribbeans.com/#card-full-stack-developer-reactjs-net-remote-work-bairesdev
-
-### Backend Engineer (Java) - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-23
-- **View Job:** https://globalcaribbeans.com/#card-backend-engineer-java-remote-work-bairesdev
-
-### Full Stack Engineer (Python & Vue.js) - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-23
-- **View Job:** https://globalcaribbeans.com/#card-full-stack-engineer-python-vue-js-remote-work-bairesdev
-
-### TypeScript Developer - Remote Work
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-23
-- **View Job:** https://globalcaribbeans.com/#card-typescript-developer-remote-work-bairesdev
 
 ### Senior QA Engineer
 - **Company:** Trust Wallet
@@ -8377,13 +8337,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-20
 - **View Job:** https://globalcaribbeans.com/#card-full-stack-developer-python-react-ai-coding-tools-sagan-recruitment
 
-### Senior Site Reliability Engineer
-- **Company:** Latino Legends
-- **Salary:** $30 – $35 / hour
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-senior-site-reliability-engineer-latino-legends
-
 ### HubSpot Full Stack Developer
 - **Company:** Talent Bridging
 - **Salary:** Not Disclosed
@@ -8460,13 +8413,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Global
 - **Posted:** 2026-11-14
 - **View Job:** https://globalcaribbeans.com/#card-software-engineer-ai-tooling-supabase-3
-
-### Senior Frontend Developer
-- **Company:** Social Discovery Group
-- **Salary:** Not Disclosed
-- **Location:** Remote - Worldwide
-- **Posted:** 2026-11-13
-- **View Job:** https://globalcaribbeans.com/#card-senior-frontend-developer-social-discovery-group
 
 ### AI Product Engineer
 - **Company:** Athyna
@@ -8615,13 +8561,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-10
 - **View Job:** https://globalcaribbeans.com/#card-head-of-ecosystem-supabase
 
-### Senior Software Engineer, Full Stack (iOS & Backend)
-- **Company:** Raya
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-10
-- **View Job:** https://globalcaribbeans.com/#card-senior-software-engineer-full-stack-ios-backend-raya
-
 ### Adobe Multi-Solution Architect (Firefly / GenStudio / Commerce) - Advertising
 - **Company:** Truelogic
 - **Salary:** Not Disclosed
@@ -8649,13 +8588,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Remote
 - **Posted:** 2026-11-06
 - **View Job:** https://globalcaribbeans.com/#card-android-engineer-creative-app-elevenlabs-3
-
-### Full-Stack Engineer (Backend Leaning) - Payments Engineering
-- **Company:** ElevenLabs
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-06
-- **View Job:** https://globalcaribbeans.com/#card-full-stack-engineer-backend-leaning-payments-engineering-elevenlabs-2
 
 ### Full-Stack Engineer - Studio
 - **Company:** ElevenLabs
@@ -8810,10 +8742,3 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-02
 - **View Job:** https://globalcaribbeans.com/#card-web-developer-wordpress-scale-army-scale-army
-
-### Senior Backend Engineer – Live Events & Ticketing SaaS
-- **Company:** Truelogic
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-01
-- **View Job:** https://globalcaribbeans.com/#card-senior-backend-engineer-live-events-ticketing-saas-truelogic
