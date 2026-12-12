@@ -2,18 +2,46 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-11T09:00:53Z
+last_updated: 2026-12-12T05:31:30Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**1247 active remote jobs** as of 2026-12-11.
+**942 active remote jobs** as of 2026-12-12.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
 ---
 
-## AI and Automation (21 open roles)
+## AI and Automation (20 open roles)
+
+### AI Systems & Automation Engineer | Scale Army
+- **Company:** Scale Army
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-ai-systems-automation-engineer-scale-army-scale-army
+
+### AI Implementation & Transformation Specialist | Scale Army
+- **Company:** Scale Army
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-ai-implementation-transformation-specialist-scale-army-scale-army
+
+### Senior HubSpot Automation Specialist
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-senior-hubspot-automation-specialist-bruntwork
+
+### Business Operations & Automation Lead
+- **Company:** Sagan Recruitment
+- **Salary:** $2,750 – $3,500 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-business-operations-automation-lead-sagan-recruitment
 
 ### Full Stack AI Engineer - Remote Work
 - **Company:** BairesDev
@@ -128,42 +156,70 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-18
 - **View Job:** https://globalcaribbeans.com/#card-nlp-engineer-social-discovery-group
 
-### Operations & Automation Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-operations-automation-manager-future-opportunities-sagan-recruitment
+## Accounting/Bookkeeping (107 open roles)
 
-### Intercom Automation Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $3,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-intercom-automation-specialist-future-opportunities-sagan-recruitment
-
-### Senior ML Engineer – Image/Video Segmentation — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $6,000 – $7,000 / month
+### Appointment Setter (Medical Billing)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-ml-engineer-image-video-segmentation-future-opportunities-sagan-recruitme
+- **Posted:** 2026-12-12
+- **View Job:** https://globalcaribbeans.com/#card-appointment-setter-medical-billing-bruntwork
 
-### Software Automations Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,000 / month
+### Accounts Receivable Specialist (Workers' Compensation & VA Billing)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-software-automations-specialist-future-opportunities-sagan-recruitment
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-accounts-receivable-specialist-workers-compensation-va-billing-bruntwork
 
-### N8N Automation Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,200 / month
+### Bookkeeper (QuickBooks Online)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-n8n-automation-specialist-future-opportunities-sagan-recruitment
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-quickbooks-online-bruntwork-10
 
-## Accounting/Bookkeeping (148 open roles)
+### Bookkeeper - QB/AR/AP with Admin Tasks
+- **Company:** Talent Bridging
+- **Salary:** Not Disclosed
+- **Location:** Remote
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-qb-ar-ap-with-admin-tasks-talent-bridging
+
+### Fund Accountant (Private Credit)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-fund-accountant-private-credit-bruntwork
+
+### Senior Accountant
+- **Company:** Sagan Recruitment
+- **Salary:** $2,750 – $3,500 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-sagan-recruitment
+
+### Billing Account Manager
+- **Company:** Sagan Recruitment
+- **Salary:** $1,350 – $2,100 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-billing-account-manager-sagan-recruitment
+
+### Construction Controller
+- **Company:** Sagan Recruitment
+- **Salary:** $5,250 – $6,000 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-construction-controller-sagan-recruitment
+
+### Finance & Accounting Manager, Property Management
+- **Company:** Sagan Recruitment
+- **Salary:** $3,250 – $4,000 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-finance-accounting-manager-property-management-sagan-recruitment
 
 ### Xero Bookkeeper
 - **Company:** BruntWork
@@ -391,40 +447,12 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-08
 - **View Job:** https://globalcaribbeans.com/#card-senior-australian-tax-accountant-xero-bruntwork
 
-### Accounts Payable Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $1,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-08
-- **View Job:** https://globalcaribbeans.com/#card-accounts-payable-specialist-sagan-recruitment-2
-
-### Senior Accounting Manager
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-07
-- **View Job:** https://globalcaribbeans.com/#card-senior-accounting-manager-bruntwork
-
 ### Accounting Manager
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-07
 - **View Job:** https://globalcaribbeans.com/#card-accounting-manager-bruntwork
-
-### Bookkeeper (Forensic Accounting)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-07
-- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-forensic-accounting-bruntwork
-
-### Bookkeeper (Xero, GST)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-07
-- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-xero-gst-bruntwork
 
 ### Bank Reconciliation and Accounts Payable Specialist (M3)
 - **Company:** BruntWork
@@ -721,13 +749,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-24
 - **View Job:** https://globalcaribbeans.com/#card-fp-a-accounting-analyst-near
 
-### Senior Bookkeeper (QuickBooks)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-24
-- **View Job:** https://globalcaribbeans.com/#card-senior-bookkeeper-quickbooks-bruntwork-2
-
 ### Catering Administration and Invoicing Coordinator
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -889,322 +910,28 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-15
 - **View Job:** https://globalcaribbeans.com/#card-lead-accountant-hire-with-near-2
 
-### Senior Accountant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
+## Admin (57 open roles)
+
+### AI-Native Executive Assistant | Scale Army
+- **Company:** Scale Army
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-future-opportunities-sagan-recruitment-4
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-ai-native-executive-assistant-scale-army-scale-army
 
-### Real Estate Financial Analyst — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,600 – $1,700 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-real-estate-financial-analyst-future-opportunities-sagan-recruitment
-
-### Financial Controller (SaaS) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $4,500 – $5,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-financial-controller-saas-future-opportunities-sagan-recruitment
-
-### Accounts Payable Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-accounts-payable-specialist-future-opportunities-sagan-recruitment
-
-### Senior Accountant- Multi entity — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-multi-entity-future-opportunities-sagan-recruitment
-
-### Accounting Assistant (QuickBooks Desktop) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $1,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-accounting-assistant-quickbooks-desktop-future-opportunities-sagan-recruitment
-
-### Construction Accountant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,300 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-construction-accountant-future-opportunities-sagan-recruitment
-
-### Accountant / Senior Accountant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-accountant-senior-accountant-future-opportunities-sagan-recruitment
-
-### Accounts Receivable Specialist — High-Volume Invoicing
-- **Company:** Sagan Recruitment
-- **Salary:** $1,850 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-accounts-receivable-specialist-high-volume-invoicing-sagan-recruitment
-
-### Senior Accountant — E-Commerce and Multi-Entity
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-e-commerce-and-multi-entity-sagan-recruitment
-
-### Accounts Receivable and Accounts Payable Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-accounts-receivable-and-accounts-payable-specialist-sagan-recruitment-2
-
-### Senior Accountant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,250 – $3,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-future-opportunities-sagan-recruitment-3
-
-### Senior Accountant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,750 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-future-opportunities-sagan-recruitment-2
-
-### Multi-Entity Controller
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-multi-entity-controller-sagan-recruitment-2
-
-### Senior Accountant — Multi-Entity
-- **Company:** Sagan Recruitment
-- **Salary:** $2,250 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-multi-entity-sagan-recruitment
-
-### Accounts Receivable and Accounts Payable Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-accounts-receivable-and-accounts-payable-specialist-sagan-recruitment
-
-### Operations and Financial Analyst
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-and-financial-analyst-sagan-recruitment
-
-### Accounts Receivable & Collections Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $600 – $1,350 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-accounts-receivable-collections-coordinator-future-opportunities-sagan-recruitme
-
-### Senior Accountant — Finance and Operations
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-finance-and-operations-sagan-recruitment
-
-### AR Accountant / Staff Accountant
-- **Company:** Sagan Recruitment
-- **Salary:** $1,450 – $2,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-ar-accountant-staff-accountant-sagan-recruitment
-
-### Medical Billing and Denials Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-medical-billing-and-denials-specialist-sagan-recruitment
-
-### Senior Construction Bookkeeper
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-construction-bookkeeper-sagan-recruitment
-
-### Property Management Accounting Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,450 – $2,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-property-management-accounting-specialist-sagan-recruitment
-
-### Senior Accountant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,750 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-future-opportunities-sagan-recruitment
-
-### Senior Client Accountant
-- **Company:** Sagan Recruitment
-- **Salary:** $3,250 – $4,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-client-accountant-sagan-recruitment-2
-
-### Accounting Clerk
-- **Company:** Sagan Recruitment
-- **Salary:** $1,730 – $2,480 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-accounting-clerk-sagan-recruitment
-
-### Accounts Receivable Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,850 – $2,600 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-accounts-receivable-specialist-sagan-recruitment
-
-### Staff Accountant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-staff-accountant-future-opportunities-sagan-recruitment
-
-### Bookkeeper — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-future-opportunities-sagan-recruitment-3
-
-### HR & Payroll Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,100 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-hr-payroll-specialist-future-opportunities-sagan-recruitment
-
-### Accountant
-- **Company:** Sagan Recruitment
-- **Salary:** $2,750 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-accountant-sagan-recruitment
-
-### Client Accounting Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-client-accounting-manager-future-opportunities-sagan-recruitment
-
-### Senior Bookkeeper — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-bookkeeper-future-opportunities-sagan-recruitment
-
-### Bookkeeper — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-future-opportunities-sagan-recruitment-2
-
-### FP&A Analyst — AI and Financial Process Automation
-- **Company:** Sagan Recruitment
-- **Salary:** $5,250 – $6,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-fp-a-analyst-ai-and-financial-process-automation-sagan-recruitment
-
-### Finance Associate — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-finance-associate-future-opportunities-sagan-recruitment
-
-### Accountant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-accountant-future-opportunities-sagan-recruitment
-
-### Bookkeeper — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-future-opportunities-sagan-recruitment
-
-### Senior Accountant / Accounting Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $4,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-accounting-manager-future-opportunities-sagan-recruitment
-
-### FP&A Analyst
-- **Company:** Sagan Recruitment
-- **Salary:** $4,250 – $5,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-fp-a-analyst-sagan-recruitment
-
-### Financial Controller – Property Management
-- **Company:** Sagan Recruitment
-- **Salary:** $2,750 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-financial-controller-property-management-sagan-recruitment
-
-### Senior Accountant / Accounting Lead — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-accountant-accounting-lead-future-opportunities-sagan-recruitment
-
-### Staff Accountant — QuickBooks Online and Multi-Entity Bookkeeping
-- **Company:** Sagan Recruitment
-- **Salary:** $950 – $1,700 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-staff-accountant-quickbooks-online-and-multi-entity-bookkeeping-sagan-recruitmen
-
-### Accounts Payable Operations Analyst
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $1,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-accounts-payable-operations-analyst-sagan-recruitment
-
-### Senior Tax & Compliance Accountant (Xero, AU Market)
+### Intake Coordinator (Behavioral Health)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-tax-compliance-accountant-xero-au-market-bruntwork
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-intake-coordinator-behavioral-health-bruntwork
 
-## Admin (73 open roles)
+### Executive Assistant to Founder / C-Suite Executive
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-to-founder-c-suite-executive-bruntwork
 
 ### Education Admin Assistant (WhatsApp)
 - **Company:** BruntWork
@@ -1234,26 +961,12 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-10
 - **View Job:** https://globalcaribbeans.com/#card-operations-administrative-coordinator-logistics-bruntwork
 
-### Administrative Coordinator
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-10
-- **View Job:** https://globalcaribbeans.com/#card-administrative-coordinator-bruntwork
-
 ### Operations & Administrative Assistant
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-10
 - **View Job:** https://globalcaribbeans.com/#card-operations-administrative-assistant-bruntwork
-
-### Executive Assistant & Chief of Staff
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-10
-- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-chief-of-staff-bruntwork-2
 
 ### Executive & Personal Assistant
 - **Company:** BruntWork
@@ -1404,14 +1117,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **View Job:** https://globalcaribbeans.com/#card-property-management-administrative-assistant-bruntwork
 
 ### Executive Assistant
-- **Company:** Remote Leverage
-- **Salary:** $1,000 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-12-07
-- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-remote-leverage-5
-
-### Executive Assistant
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
@@ -1441,13 +1146,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-07
 - **View Job:** https://globalcaribbeans.com/#card-administrative-assistant-ceo-support-bruntwork
 
-### Payroll Data Entry Specialist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-07
-- **View Job:** https://globalcaribbeans.com/#card-payroll-data-entry-specialist-bruntwork-2
-
 ### Receptionist and Outbound Caller
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -1468,13 +1166,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-03
 - **View Job:** https://globalcaribbeans.com/#card-administrative-assistant-accounting-bruntwork
-
-### Administrative Assistant
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-03
-- **View Job:** https://globalcaribbeans.com/#card-administrative-assistant-bruntwork-6
 
 ### Admin Assistant (Document Verification)
 - **Company:** BruntWork
@@ -1519,26 +1210,12 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-01
 - **View Job:** https://globalcaribbeans.com/#card-executive-assistant-bruntwork-5
 
-### Admin Assistant (Restaurant & Hospitality)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-30
-- **View Job:** https://globalcaribbeans.com/#card-admin-assistant-restaurant-hospitality-bruntwork
-
 ### Window Estimator (VQuote)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-window-estimator-vquote-bruntwork
-
-### Client Deliverables & Administrative Coordinator (Real Estate Media)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-client-deliverables-administrative-coordinator-real-estate-media-bruntwork
 
 ### Administrative Virtual Assistant
 - **Company:** Talent Bridging
@@ -1640,92 +1317,43 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-16
 - **View Job:** https://globalcaribbeans.com/#card-data-entry-associate-hired-remoteli
 
-### Virtual Assistant
-- **Company:** Hotelagio
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-16
-- **View Job:** https://globalcaribbeans.com/#card-virtual-assistant-hotelagio
+## Customer support (42 open roles)
 
-### Office Assistant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-office-assistant-future-opportunities-sagan-recruitment
-
-### Scheduling & Admin Coordinator — Future Opportunities
+### Customer Service Representative
 - **Company:** Sagan Recruitment
 - **Salary:** $1,200 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-scheduling-admin-coordinator-future-opportunities-sagan-recruitment
-
-### Executive Assistant — Home Services
-- **Company:** Sagan Recruitment
-- **Salary:** $750 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-home-services-sagan-recruitment
-
-### REO Administrative Assistant
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
 - **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-reo-administrative-assistant-sagan-recruitment
+- **Posted:** 2026-12-12
+- **View Job:** https://globalcaribbeans.com/#card-customer-service-representative-sagan-recruitment-5
 
-### Executive Assistant / Care Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $750 – $1,500 / month
+### Fortinet IT Support Specialist (Network Security)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-care-coordinator-future-opportunities-sagan-recruitment
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-fortinet-it-support-specialist-network-security-bruntwork
 
-### Virtual Receptionist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $800 – $1,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-virtual-receptionist-future-opportunities-sagan-recruitment
-
-### Project Coordinator and Executive Assistant
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-project-coordinator-and-executive-assistant-sagan-recruitment
-
-### Executive Assistant to Founder — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-to-founder-future-opportunities-sagan-recruitment
-
-### Executive Assistant to the CEO — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-to-the-ceo-future-opportunities-sagan-recruitment
-
-### Executive Assistant to Founder/CEO — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-executive-assistant-to-founder-ceo-future-opportunities-sagan-recruitment
-
-### Bilingual Customer Support & Administrative Assistant
-- **Company:** Sagan Recruitment
-- **Salary:** $800 – $1,000 / month
+### (Fluent English & Spanish) Customer Support Consultant, fintech
+- **Company:** SupportYourApp
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
 - **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-bilingual-customer-support-administrative-assistant-sagan-recruitment
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-fluent-english-spanish-customer-support-consultant-fintech-supportyourapp
 
-## Customer support (63 open roles)
+### Customer Success Manager, National Accounts
+- **Company:** Sagan Recruitment
+- **Salary:** $2,250 – $3,000 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-customer-success-manager-national-accounts-sagan-recruitment
+
+### After-Hours Customer Service Representative, Home Services
+- **Company:** Sagan Recruitment
+- **Salary:** $1,050 – $1,800 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-after-hours-customer-service-representative-home-services-sagan-recruitment
 
 ### Bilingual Customer Service Representative
 - **Company:** Sagan Recruitment
@@ -1786,13 +1414,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-08
 - **View Job:** https://globalcaribbeans.com/#card-en-fr-bilingual-application-support-engineer-flexspring
 
-### Customer Support Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-08
-- **View Job:** https://globalcaribbeans.com/#card-customer-support-specialist-sagan-recruitment-4
-
 ### Bilingual Customer Service & Administrative Specialist
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -1843,13 +1464,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-04
 - **View Job:** https://globalcaribbeans.com/#card-customer-technical-support-manager-near
-
-### Customer Support Agent (CRM)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-03
-- **View Job:** https://globalcaribbeans.com/#card-customer-support-agent-crm-bruntwork
 
 ### FinTech Customer Support Specialist (Zendesk)
 - **Company:** BruntWork
@@ -1942,13 +1556,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-customer-support-representative-bruntwork
 
-### Customer Service Representative (Field Routes)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-24
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-representative-field-routes-bruntwork
-
 ### Customer Support Representative (Go High Level)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -2015,169 +1622,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-12
 - **View Job:** https://globalcaribbeans.com/#card-bilingual-customer-service-representative-bruntwork-4
 
-### Customer Service Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
+## Data/Analytics (27 open roles)
+
+### Senior Data Architect (Snowflake)- Market Research
+- **Company:** Truelogic
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-manager-future-opportunities-sagan-recruitment
-
-### IT and Automation Support Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-it-and-automation-support-specialist-future-opportunities-sagan-recruitment
-
-### Customer Service Representative — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $1,700 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-representative-future-opportunities-sagan-recruitment-2
-
-### Customer Service Representative (CSR) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,100 – $1,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-representative-csr-future-opportunities-sagan-recruitment
-
-### Operations Support Specialist – Business Intelligence — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,500 – $4,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-operations-support-specialist-business-intelligence-future-opportunities-sagan-r
-
-### Customer Service Coordinator (Transportation Ops) (Part-time) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $960 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-coordinator-transportation-ops-part-time-future-opportunities-s
-
-### Government and Institutional Customer Service Representative
-- **Company:** Sagan Recruitment
-- **Salary:** $600 – $1,350 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-government-and-institutional-customer-service-representative-sagan-recruitment
-
-### Weekend Customer Service Representative — Home Services
-- **Company:** Sagan Recruitment
-- **Salary:** $750 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-weekend-customer-service-representative-home-services-sagan-recruitment
-
-### Senior Customer Service Representative
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-customer-service-representative-sagan-recruitment
-
-### Inbound Customer Service Representative, Home Services — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,249 – $2,999 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-inbound-customer-service-representative-home-services-future-opportunities-sagan
-
-### Level 3 Help Desk Engineer
-- **Company:** Sagan Recruitment
-- **Salary:** $2,250 – $3,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-level-3-help-desk-engineer-sagan-recruitment
-
-### Inbound Customer Service Representative
-- **Company:** Sagan Recruitment
-- **Salary:** $2,249 – $2,999 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-inbound-customer-service-representative-sagan-recruitment
-
-### Client Support Specialist — US Payroll
-- **Company:** Sagan Recruitment
-- **Salary:** $2,600 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-client-support-specialist-us-payroll-sagan-recruitment
-
-### Customer Service Representative — Foundation Repair
-- **Company:** Sagan Recruitment
-- **Salary:** $1,050 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-representative-foundation-repair-sagan-recruitment
-
-### Customer Service Representative — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $900 – $1,300 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-representative-future-opportunities-sagan-recruitment
-
-### Customer Service Representative — Order and Quote Processing
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-representative-order-and-quote-processing-sagan-recruitment
-
-### Customer Service Representative, Appointment Setting
-- **Company:** Sagan Recruitment
-- **Salary:** $1,050 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-representative-appointment-setting-sagan-recruitment
-
-### Customer Service & Scheduling Representative, HVAC — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $550 – $1,300 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-scheduling-representative-hvac-future-opportunities-sagan-recru
-
-### Operations Support Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-support-specialist-future-opportunities-sagan-recruitment
-
-### Client Support Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-client-support-specialist-future-opportunities-sagan-recruitment
-
-### Customer Service Escalations Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-escalations-specialist-sagan-recruitment
-
-### Real Estate Acquisitions Closer
-- **Company:** Sagan Recruitment
-- **Salary:** $750 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-real-estate-acquisitions-closer-sagan-recruitment
-
-### Customer Service Associate
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-associate-sagan-recruitment
-
-## Data/Analytics (35 open roles)
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-senior-data-architect-snowflake-market-research-truelogic
 
 ### Data Engineer (Python & BigQuery) - Remote Work
 - **Company:** BairesDev
@@ -2362,70 +1814,35 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-12
 - **View Job:** https://globalcaribbeans.com/#card-procurement-lead-supabase
 
-### Data Integration Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,300 / month
+## Design and Creative (65 open roles)
+
+### Packaging Designer
+- **Company:** Hired Remoteli
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-data-integration-specialist-future-opportunities-sagan-recruitment
+- **Posted:** 2026-12-12
+- **View Job:** https://globalcaribbeans.com/#card-packaging-designer-hired-remoteli-2
 
-### Database and Reporting Analyst
-- **Company:** Sagan Recruitment
-- **Salary:** $2,250 – $3,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-database-and-reporting-analyst-sagan-recruitment
-
-### ServiceTitan Administrator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-servicetitan-administrator-future-opportunities-sagan-recruitment
-
-### Temporary Vendor Operations and Data Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
+### Product Designer (UX/UI) | Scale Army
+- **Company:** Scale Army
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-temporary-vendor-operations-and-data-specialist-sagan-recruitment
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-product-designer-ux-ui-scale-army-scale-army
 
-### Technical SEO Reporting Analyst — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-technical-seo-reporting-analyst-future-opportunities-sagan-recruitment
-
-### Specialized CRM Administrator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
+### Licensed Packaging Designer
+- **Company:** Hired Remoteli
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-specialized-crm-administrator-future-opportunities-sagan-recruitment
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-licensed-packaging-designer-hired-remoteli
 
-### Real Estate Valuation Analyst/ Underwriter — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,700 – $2,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-real-estate-valuation-analyst-underwriter-future-opportunities-sagan-recruitment
-
-### Customer Service Team Lead
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-team-lead-sagan-recruitment
-
-### Data Engineer
-- **Company:** Addepto
+### Brand Designer & Account Manager
+- **Company:** Handsome Brands
 - **Salary:** Not Disclosed
 - **Location:** Remote
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-data-engineer-addepto
-
-## Design and Creative (79 open roles)
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-brand-designer-account-manager-handsome-brands
 
 ### Graphic Designer
 - **Company:** BetterMe
@@ -2469,13 +1886,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-10
 - **View Job:** https://globalcaribbeans.com/#card-graphic-designer-brand-identity-website-design-bruntwork
 
-### Video Editor (Podcast & Social Media Content)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-09
-- **View Job:** https://globalcaribbeans.com/#card-video-editor-podcast-social-media-content-bruntwork
-
 ### Tech Pack Designer
 - **Company:** Hired Remoteli
 - **Salary:** Not Disclosed
@@ -2489,20 +1899,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-09
 - **View Job:** https://globalcaribbeans.com/#card-graphic-designer-video-editor-bruntwork
-
-### Graphic Designer
-- **Company:** Remote Leverage
-- **Salary:** $1,400 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-09
-- **View Job:** https://globalcaribbeans.com/#card-graphic-designer-remote-leverage-10
-
-### Video Editor – Content Production & Brand Management
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-09
-- **View Job:** https://globalcaribbeans.com/#card-video-editor-content-production-brand-management-bruntwork
 
 ### Mass Retailer RFQ Textile Designer
 - **Company:** Hired Remoteli
@@ -2764,13 +2160,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-20
 - **View Job:** https://globalcaribbeans.com/#card-apparel-packaging-designer-vector-design-production-bruntwork
 
-### Web Designer (E-commerce)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-20
-- **View Job:** https://globalcaribbeans.com/#card-web-designer-e-commerce-bruntwork
-
 ### Junior Video Editor | Scale Army
 - **Company:** Scale Army
 - **Salary:** Not Disclosed
@@ -2883,105 +2272,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-12
 - **View Job:** https://globalcaribbeans.com/#card-graphic-motion-designer-ai-remote-allfeams
 
-### Kitchen Cabinet Designer
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-kitchen-cabinet-designer-talent-bridging
-
-### Graphic Designer — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-graphic-designer-future-opportunities-sagan-recruitment-2
-
-### Marketing Web Designer — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-marketing-web-designer-future-opportunities-sagan-recruitment
-
-### Marketing Web Designer (Webflow + Graphic Design) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-marketing-web-designer-webflow-graphic-design-future-opportunities-sagan-recruit
-
-### Graphic Designer — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,300 – $1,800 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-graphic-designer-future-opportunities-sagan-recruitment
-
-### Paid Social Video Editor — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-paid-social-video-editor-future-opportunities-sagan-recruitment
-
-### AutoCAD Designer (Temporary/Hourly) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $8 – $12 / hour
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-autocad-designer-temporary-hourly-future-opportunities-sagan-recruitment
-
-### Production Graphic Designer
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-production-graphic-designer-sagan-recruitment
-
-### Pool Designer, Vip3D / Pool Studio — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $1,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-pool-designer-vip3d-pool-studio-future-opportunities-sagan-recruitment
-
-### Full-length YouTube Video Editor
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-full-length-youtube-video-editor-sagan-recruitment
-
-### Junior Presentation & Visual Designer — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,300 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-junior-presentation-visual-designer-future-opportunities-sagan-recruitment
-
-### Webflow Website Designer/Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,400 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-webflow-website-designer-specialist-future-opportunities-sagan-recruitment
-
-### Tech Pack Designer
-- **Company:** Hired Remoteli
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-tech-pack-designer-hired-remoteli-4
-
-### Senior Brand & Graphic Designer (Product Data Sheets)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-brand-graphic-designer-product-data-sheets-bruntwork
-
-## IT/Engineering (13 open roles)
+## IT/Engineering (10 open roles)
 
 ### Tier 2 IT Support Engineer
 - **Company:** BruntWork
@@ -3053,28 +2344,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-23
 - **View Job:** https://globalcaribbeans.com/#card-it-security-support-analyst-openzeppelin
 
-### Systems Administrator III — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $5,000 – $6,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-systems-administrator-iii-future-opportunities-sagan-recruitment
-
-### NetSuite Developer & Systems Administrator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-netsuite-developer-systems-administrator-future-opportunities-sagan-recruitment
-
-### Information Security Engineer - Application Security
-- **Company:** Camunda
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-information-security-engineer-application-security-camunda
-
-## Legal (8 open roles)
+## Legal (4 open roles)
 
 ### Product Counsel, Tokenization & Digital Assets
 - **Company:** Alpaca
@@ -3097,20 +2367,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-senior-legal-counsel-athyna
 
-### Legal Assistant (MyCase)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-01
-- **View Job:** https://globalcaribbeans.com/#card-legal-assistant-mycase-bruntwork-2
-
-### Legal Assistant
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-24
-- **View Job:** https://globalcaribbeans.com/#card-legal-assistant-bruntwork
-
 ### Corporate Counsel, Commercial
 - **Company:** Carrot
 - **Salary:** $140,000 – $160,000 / year
@@ -3118,21 +2374,49 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-22
 - **View Job:** https://globalcaribbeans.com/#card-corporate-counsel-commercial-carrot
 
-### Discovery Paralegal — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,300 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-discovery-paralegal-future-opportunities-sagan-recruitment
+## Online Marketing (149 open roles)
 
-### Legal Assistant (Full-Time or Part-Time Option) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,800 / month
+### Content & Marketing Coordinator
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-legal-assistant-full-time-or-part-time-option-future-opportunities-sagan-recruit
+- **Posted:** 2026-12-12
+- **View Job:** https://globalcaribbeans.com/#card-content-marketing-coordinator-bruntwork
 
-## Online Marketing (201 open roles)
+### Performance Marketing Specialist (Google Ads, Meta & SEO)
+- **Company:** Somewhere
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-performance-marketing-specialist-google-ads-meta-seo-somewhere
+
+### Marketing Assistant & Administrative Support (Publishing)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-marketing-assistant-administrative-support-publishing-bruntwork
+
+### E-Commerce Assistant (Shopify, Klaviyo)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-e-commerce-assistant-shopify-klaviyo-bruntwork-2
+
+### Head of Paid Media
+- **Company:** Sagan Recruitment
+- **Salary:** $4,250 – $5,000 / month
+- **Location:** Global
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-head-of-paid-media-sagan-recruitment
+
+### Webflow & Framer Website Manager
+- **Company:** Sagan Recruitment
+- **Salary:** $1,750 – $2,500 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-webflow-framer-website-manager-sagan-recruitment
 
 ### Social Media Manager (Meta Ads)
 - **Company:** BruntWork
@@ -3231,13 +2515,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-10
 - **View Job:** https://globalcaribbeans.com/#card-social-media-coordinator-medical-aesthetics-bruntwork
-
-### Senior Paid Media Strategist (Google Ads & LinkedIn Ads)
-- **Company:** Mappa
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-10
-- **View Job:** https://globalcaribbeans.com/#card-senior-paid-media-strategist-google-ads-linkedin-ads-mappa
 
 ### MedTech PR & Social Media Specialist
 - **Company:** BruntWork
@@ -3372,13 +2649,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-08
 - **View Job:** https://globalcaribbeans.com/#card-social-media-growth-admin-coordinator-children-s-sports-bruntwork
 
-### Marketing & Creative Specialist (GA4, WordPress)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-08
-- **View Job:** https://globalcaribbeans.com/#card-marketing-creative-specialist-ga4-wordpress-bruntwork
-
 ### Social Media Coordinator (Jewellery & Gifting E-commerce)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -3392,13 +2662,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-08
 - **View Job:** https://globalcaribbeans.com/#card-social-media-content-creator-bruntwork-4
-
-### Content Marketing Specialist
-- **Company:** Nexford University
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-12-08
-- **View Job:** https://globalcaribbeans.com/#card-content-marketing-specialist-nexford-university
 
 ### Vertical Marketing Specialist
 - **Company:** Lupa
@@ -3547,13 +2810,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-03
 - **View Job:** https://globalcaribbeans.com/#card-salesforce-marketing-cloud-email-production-specialist-bruntwork
 
-### Digital Marketer (Shopify & Klaviyo)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-03
-- **View Job:** https://globalcaribbeans.com/#card-digital-marketer-shopify-klaviyo-bruntwork
-
 ### Paid Advertising Specialist (Shopify)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -3666,13 +2922,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-e-commerce-marketing-design-specialist-scale-army-scale-army
 
-### Social Media Manager (Adobe Creative Suite)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-02
-- **View Job:** https://globalcaribbeans.com/#card-social-media-manager-adobe-creative-suite-bruntwork-3
-
 ### YouTube Content Editor and Strategist
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -3722,13 +2971,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-01
 - **View Job:** https://globalcaribbeans.com/#card-social-media-digital-marketing-specialist-menswear-bruntwork
 
-### Social Media Content & Copy Assistant
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-01
-- **View Job:** https://globalcaribbeans.com/#card-social-media-content-copy-assistant-bruntwork
-
 ### Paid Social Media Specialist (DTC & Seasonal E-Commerce)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -3770,13 +3012,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-social-media-assistant-fashion-e-commerce-bruntwork
-
-### Social Media Coordinator – Short-Form Video & Community Growth
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-30
-- **View Job:** https://globalcaribbeans.com/#card-social-media-coordinator-short-form-video-community-growth-bruntwork
 
 ### Content Engineer (SEO & AI Search)
 - **Company:** BruntWork
@@ -3932,13 +3167,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-digital-marketing-specialist-books-multimedia-publishing-videos-blog-content-bru
 
-### E-Commerce Manager (Retention + Klaviyo)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-e-commerce-manager-retention-klaviyo-bruntwork
-
 ### Social Media Specialist (Education)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -4029,14 +3257,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-23
 - **View Job:** https://globalcaribbeans.com/#card-shopify-klaviyo-specialist-e-commerce-design-bruntwork
-
-### Digital Marketing & Social Media Specialist (Hospitality)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-23
-- **View Job:** https://globalcaribbeans.com/#card-digital-marketing-social-media-specialist-hospitality-bruntwork
 
 ### Social Media & Community Specialist
 - **Company:** BruntWork
@@ -4139,26 +3359,12 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-16
 - **View Job:** https://globalcaribbeans.com/#card-email-marketing-specialist-remotely-talents-client-confidential
 
-### Social Media Manager
-- **Company:** Hotelagio
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-16
-- **View Job:** https://globalcaribbeans.com/#card-social-media-manager-hotelagio
-
 ### CRO Content Manager, AI-First
 - **Company:** Puffy
 - **Salary:** Not Disclosed
 - **Location:** Global
 - **Posted:** 2026-11-16
 - **View Job:** https://globalcaribbeans.com/#card-cro-content-manager-ai-first-puffy
-
-### Content Writer
-- **Company:** Hotelagio
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-16
-- **View Job:** https://globalcaribbeans.com/#card-content-writer-hotelagio
 
 ### Growth & Marketing Specialist
 - **Company:** Hired Remoteli
@@ -4180,13 +3386,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-13
 - **View Job:** https://globalcaribbeans.com/#card-ad-operations-campaign-manager-google-ad-manager-bruntwork
-
-### Social Media Marketing Assistant (Real Estate)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-13
-- **View Job:** https://globalcaribbeans.com/#card-social-media-marketing-assistant-real-estate-bruntwork
 
 ### Administrative and Social Media Assistant (Fashion Accessories)
 - **Company:** BruntWork
@@ -4223,329 +3422,42 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-12
 - **View Job:** https://globalcaribbeans.com/#card-marketing-creative-specialist-adobe-creative-suite-bruntwork
 
-### Social Media Content Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,200 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-social-media-content-specialist-future-opportunities-sagan-recruitment-2
+## Operations (76 open roles)
 
-### Performance Marketing Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-performance-marketing-specialist-future-opportunities-sagan-recruitment
-
-### Marketing & Content Assistant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $1,400 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-marketing-content-assistant-future-opportunities-sagan-recruitment
-
-### Senior Paid Media Strategist – Meta Ads — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-senior-paid-media-strategist-meta-ads-future-opportunities-sagan-recruitment
-
-### Senior Paid Media Strategist – Google Ads — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-senior-paid-media-strategist-google-ads-future-opportunities-sagan-recruitment
-
-### Content Writer – LinkedIn & Newsletter — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-content-writer-linkedin-newsletter-future-opportunities-sagan-recruitment
-
-### Content & Creative Strategist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-content-creative-strategist-future-opportunities-sagan-recruitment
-
-### SEO & Local Visibility Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-seo-local-visibility-specialist-future-opportunities-sagan-recruitment
-
-### Marketing Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-marketing-specialist-future-opportunities-sagan-recruitment
-
-### Part-Time Social Media Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-part-time-social-media-specialist-future-opportunities-sagan-recruitment
-
-### Email and SMS Marketing Strategist — Klaviyo
-- **Company:** Sagan Recruitment
-- **Salary:** $2,250 – $3,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-email-and-sms-marketing-strategist-klaviyo-sagan-recruitment
-
-### Paid Media and GoHighLevel Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-paid-media-and-gohighlevel-specialist-future-opportunities-sagan-recruitment
-
-### Part-Time Marketing Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $750 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-part-time-marketing-specialist-future-opportunities-sagan-recruitment
-
-### Growth Marketing Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-growth-marketing-coordinator-sagan-recruitment
-
-### TikTok Shop Performance Marketing Specialist (GMV Max)
-- **Company:** BruntWork
+### Event Coordinator | Scale Army
+- **Company:** Scale Army
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-tiktok-shop-performance-marketing-specialist-gmv-max-bruntwork
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-event-coordinator-scale-army-scale-army
 
-### Social Media Assistant (Real Estate)
-- **Company:** BruntWork
+### Blank Inventory Analyst
+- **Company:** Hired Remoteli
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-social-media-assistant-real-estate-bruntwork
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-blank-inventory-analyst-hired-remoteli
 
-### Amazon Brand Manager — Operations and PPC
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
+### Switch Engineer
+- **Company:** Athyna
+- **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-amazon-brand-manager-operations-and-ppc-sagan-recruitment
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-switch-engineer-athyna
 
-### Head of Web Growth & Conversion
+### Operations & Supply Chain Manager
 - **Company:** Sagan Recruitment
-- **Salary:** $5,250 – $6,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-head-of-web-growth-conversion-sagan-recruitment-2
-
-### Email Marketing Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
+- **Salary:** $4,000 – $5,800 / month
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-email-marketing-specialist-future-opportunities-sagan-recruitment
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-operations-supply-chain-manager-sagan-recruitment
 
-### Senior Digital Marketing Manager
-- **Company:** Sagan Recruitment
-- **Salary:** $5,250 – $6,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-digital-marketing-manager-sagan-recruitment
-
-### Community & Social Media Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,300 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-community-social-media-specialist-future-opportunities-sagan-recruitment
-
-### Performance Media Buyer — Home Services
-- **Company:** Sagan Recruitment
-- **Salary:** $2,750 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-performance-media-buyer-home-services-sagan-recruitment
-
-### SEO Strategist and Organic Growth Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $2,750 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-seo-strategist-and-organic-growth-specialist-sagan-recruitment
-
-### Copywriter — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-copywriter-future-opportunities-sagan-recruitment
-
-### Social Media and Paid Ads Manager
-- **Company:** Sagan Recruitment
-- **Salary:** $1,550 – $2,300 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-social-media-and-paid-ads-manager-sagan-recruitment
-
-### Paid Media Implementation Specialist
+### Industrial Construction Estimator
 - **Company:** Sagan Recruitment
 - **Salary:** $1,750 – $2,500 / month
 - **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-paid-media-implementation-specialist-sagan-recruitment
-
-### Email & SMS Marketing Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-email-sms-marketing-specialist-future-opportunities-sagan-recruitment
-
-### Local SEO Specialist — Home Services Agency
-- **Company:** Sagan Recruitment
-- **Salary:** $3,250 – $4,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-local-seo-specialist-home-services-agency-sagan-recruitment
-
-### Social Media and Content Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-social-media-and-content-coordinator-future-opportunities-sagan-recruitment
-
-### Social Media Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $1,800 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-social-media-specialist-future-opportunities-sagan-recruitment
-
-### Paid Search Channel Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $4,000 – $5,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-paid-search-channel-manager-future-opportunities-sagan-recruitment
-
-### Senior SEO Team Lead — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $4,500 – $5,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-seo-team-lead-future-opportunities-sagan-recruitment
-
-### Marketing Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-marketing-coordinator-future-opportunities-sagan-recruitment
-
-### Performance Copywriter — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-performance-copywriter-future-opportunities-sagan-recruitment
-
-### Paid Social Channel Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,000 – $5,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-paid-social-channel-specialist-future-opportunities-sagan-recruitment
-
-### SEO Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-seo-specialist-future-opportunities-sagan-recruitment
-
-### Email Marketing Designer (Klaviyo Focus) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,000 – $4,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-email-marketing-designer-klaviyo-focus-future-opportunities-sagan-recruitment
-
-### Digital Marketing Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-digital-marketing-coordinator-future-opportunities-sagan-recruitment
-
-### Social Media Content Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-social-media-content-specialist-future-opportunities-sagan-recruitment
-
-### Senior Amazon PPC Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-amazon-ppc-specialist-future-opportunities-sagan-recruitment
-
-### Content Writer – Food & Recipe Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-content-writer-food-recipe-specialist-future-opportunities-sagan-recruitment
-
-### Technical SEO & Content Lead — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-technical-seo-content-lead-future-opportunities-sagan-recruitment
-
-### Technical SEO & Content Lead (AI/AEO Experience) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,500 – $4,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-technical-seo-content-lead-ai-aeo-experience-future-opportunities-sagan-recruitm
-
-### Local SEO Specialist — Webflow & Multi-Location
-- **Company:** Sagan Recruitment
-- **Salary:** $2,450 – $3,200 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-local-seo-specialist-webflow-multi-location-sagan-recruitment
-
-### Digital Marketing Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,000 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-digital-marketing-manager-future-opportunities-sagan-recruitment
-
-### Performance Marketing Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-performance-marketing-manager-future-opportunities-sagan-recruitment
-
-## Operations (119 open roles)
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-industrial-construction-estimator-sagan-recruitment
 
 ### B2B Supplier Acquisition and Onboarding Specialist (Skilled Trades)
 - **Company:** BruntWork
@@ -4648,13 +3560,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **View Job:** https://globalcaribbeans.com/#card-property-management-administrator-bruntwork
 
 ### Dispatcher
-- **Company:** Sagan Recruitment
-- **Salary:** $850 – $1,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-08
-- **View Job:** https://globalcaribbeans.com/#card-dispatcher-sagan-recruitment-2
-
-### Dispatcher
 - **Company:** WorkBetterNow
 - **Salary:** $1,340 / month
 - **Location:** LATAM / Caribbean
@@ -4667,13 +3572,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-04
 - **View Job:** https://globalcaribbeans.com/#card-property-management-assistant-yardi-breeze-bruntwork
-
-### Operations Coordinator
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-04
-- **View Job:** https://globalcaribbeans.com/#card-operations-coordinator-bruntwork-2
 
 ### Bilingual Property Maintenance Coordinator – AppFolio (Spanish)
 - **Company:** BruntWork
@@ -4875,13 +3773,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-revenue-operations-manager-canonical
 
-### Property Management Assistant
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-property-management-assistant-bruntwork
-
 ### Senior Workday Analyst - Remote work | REF#297702
 - **Company:** BairesDev
 - **Salary:** Not Disclosed
@@ -4994,13 +3885,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-19
 - **View Job:** https://globalcaribbeans.com/#card-senior-customer-intelligence-manager-camunda
 
-### Team Lead, Payer Enrollment
-- **Company:** Medallion
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-team-lead-payer-enrollment-medallion
-
 ### Head of Strategic Pursuits
 - **Company:** ElevenLabs
 - **Salary:** Not Disclosed
@@ -5071,13 +3955,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-13
 - **View Job:** https://globalcaribbeans.com/#card-marketing-operations-specialist-somewhere
 
-### Global Supply Chain & Procurement Professional
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-global-supply-chain-procurement-professional-bruntwork
-
 ### Roofing Estimator and Takeoff Specialist
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -5085,312 +3962,36 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-12
 - **View Job:** https://globalcaribbeans.com/#card-roofing-estimator-and-takeoff-specialist-bruntwork
 
-### Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,600 – $1,800 / month
-- **Location:** LATAM / Caribbean
+## Other (106 open roles)
+
+### Revit Drafter & 3D Rendering Specialist (Spanish Bilingual)
+- **Company:** Talent Bridging
+- **Salary:** Not Disclosed
+- **Location:** Remote
 - **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-operations-coordinator-future-opportunities-sagan-recruitment-4
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-revit-drafter-3d-rendering-specialist-spanish-bilingual-talent-bridging
 
-### Short-Term Rental Property Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-short-term-rental-property-manager-future-opportunities-sagan-recruitment
-
-### Call Quality & Operations Manager – Home Services — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-call-quality-operations-manager-home-services-future-opportunities-sagan-recruit
-
-### Dispatch & Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-dispatch-operations-coordinator-future-opportunities-sagan-recruitment
-
-### Project Management Assistant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-project-management-assistant-future-opportunities-sagan-recruitment
-
-### Mortgage Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,400 – $1,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-mortgage-operations-coordinator-future-opportunities-sagan-recruitment
-
-### REO Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-reo-operations-coordinator-future-opportunities-sagan-recruitment
-
-### Logistics Dispatcher – Oversize Freight — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-logistics-dispatcher-oversize-freight-future-opportunities-sagan-recruitment
-
-### Cloud Operations Specialist – AI Document Workflow — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $4,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-cloud-operations-specialist-ai-document-workflow-future-opportunities-sagan-recr
-
-### Transaction Coordinator – SBA Lending — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,650 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-transaction-coordinator-sba-lending-future-opportunities-sagan-recruitment
-
-### Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,300 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-operations-coordinator-future-opportunities-sagan-recruitment-3
-
-### Lead Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,700 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-lead-operations-coordinator-future-opportunities-sagan-recruitment
-
-### Property Management Operations Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,300 – $2,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-property-management-operations-manager-future-opportunities-sagan-recruitment
-
-### Marketing Operations Manager — Client Portfolio
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-marketing-operations-manager-client-portfolio-sagan-recruitment
-
-### Bilingual Assistant Property Manager
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-bilingual-assistant-property-manager-sagan-recruitment
-
-### Sales Operations Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-sales-operations-coordinator-sagan-recruitment-2
-
-### Operations Manager — Outport Operations
-- **Company:** Sagan Recruitment
-- **Salary:** $3,250 – $4,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-manager-outport-operations-sagan-recruitment
-
-### Operations Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,850 – $2,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-specialist-future-opportunities-sagan-recruitment
-
-### Website Coordinator — Shopify
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-website-coordinator-shopify-sagan-recruitment
-
-### Operations Coordinator — Field Services
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,700 / month
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-coordinator-field-services-sagan-recruitment
-
-### Property Manager
-- **Company:** Sagan Recruitment
-- **Salary:** $1,330 – $2,080 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-property-manager-sagan-recruitment
-
-### CRM & Sales Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $750 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-crm-sales-operations-coordinator-future-opportunities-sagan-recruitment
-
-### Head of Revenue Operations
-- **Company:** Sagan Recruitment
-- **Salary:** $5,250 – $6,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-head-of-revenue-operations-sagan-recruitment-2
-
-### Real Estate Transaction Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-real-estate-transaction-coordinator-sagan-recruitment
-
-### Senior Leasing & Sales Operations Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-leasing-sales-operations-specialist-sagan-recruitment
-
-### Operations and Finance Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-and-finance-coordinator-sagan-recruitment
-
-### Senior Payroll & Benefits Lead — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-payroll-benefits-lead-future-opportunities-sagan-recruitment
-
-### Marketing & Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-marketing-operations-coordinator-future-opportunities-sagan-recruitment
-
-### Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,600 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-coordinator-future-opportunities-sagan-recruitment-2
-
-### Assistant Service Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-assistant-service-coordinator-future-opportunities-sagan-recruitment
-
-### Digital Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-digital-operations-coordinator-future-opportunities-sagan-recruitment
-
-### HubSpot Administrator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-hubspot-administrator-future-opportunities-sagan-recruitment
-
-### Operations Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $3,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-coordinator-future-opportunities-sagan-recruitment
-
-### Regional Sourcing Team Lead
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-regional-sourcing-team-lead-sagan-recruitment-2
-
-### Financial and Operations Analyst
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-financial-and-operations-analyst-sagan-recruitment
-
-### Head of Operations — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $6,000 – $6,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-head-of-operations-future-opportunities-sagan-recruitment
-
-### Property Management Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-property-management-coordinator-sagan-recruitment-3
-
-### Land Data Researcher — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-land-data-researcher-future-opportunities-sagan-recruitment
-
-### CX and AI Operations Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-cx-and-ai-operations-specialist-sagan-recruitment
-
-### Reporting & Operations Analyst — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-reporting-operations-analyst-future-opportunities-sagan-recruitment
-
-### Training Content Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $850 – $1,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-training-content-specialist-sagan-recruitment
-
-### TikTok Shop Operations Specialist
-- **Company:** BruntWork
+### Strategic Special Projects Lead (Work From Home)
+- **Company:** Persona
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-tiktok-shop-operations-specialist-bruntwork
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-strategic-special-projects-lead-work-from-home-persona
 
-### Transportation Dispatcher — Luxury Fleet
+### Real Estate & Property Law Specialist
+- **Company:** Turing Enterprise
+- **Salary:** Not Disclosed
+- **Location:** Remote
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-real-estate-property-law-specialist-turing-enterprise
+
+### Property Law Research Associate
 - **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-transportation-dispatcher-luxury-fleet-sagan-recruitment
-
-## Other (153 open roles)
+- **Salary:** $1,100 – $1,500 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-property-law-research-associate-sagan-recruitment
 
 ### Lead Nurture Coordinator (GoHighLevel)
 - **Company:** BruntWork
@@ -5427,13 +4028,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-11
 - **View Job:** https://globalcaribbeans.com/#card-senior-shop-detailer-bruntwork
 
-### Revit Drafter & 3D Rendering Specialist
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-10
-- **View Job:** https://globalcaribbeans.com/#card-revit-drafter-3d-rendering-specialist-talent-bridging
-
 ### Australian Healthcare Administration Manager – Halaxy
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -5447,13 +4041,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-10
 - **View Job:** https://globalcaribbeans.com/#card-junior-underwriter-loan-origination-systems-bruntwork
-
-### CAD Drafter (MicroVellum)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-10
-- **View Job:** https://globalcaribbeans.com/#card-cad-drafter-microvellum-bruntwork-2
 
 ### Drafter (Furniture Manufacturing)
 - **Company:** BruntWork
@@ -5696,13 +4283,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-market-specialist-quinto
 
-### Restaurant Phone Order Taker (Post POS)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-02
-- **View Job:** https://globalcaribbeans.com/#card-restaurant-phone-order-taker-post-pos-bruntwork
-
 ### Electrical Estimator (SimPro)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -5724,13 +4304,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-01
 - **View Job:** https://globalcaribbeans.com/#card-sales-booking-coordinator-lead-conversion-customer-care-bruntwork
 
-### BIM and 3D Rendering Specialist (Revit & AutoCAD)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-01
-- **View Job:** https://globalcaribbeans.com/#card-bim-and-3d-rendering-specialist-revit-autocad-bruntwork
-
 ### Tenant Relocation Coordinator (Spanish Bilingual)
 - **Company:** Talent Bridging
 - **Salary:** Not Disclosed
@@ -5746,22 +4319,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Bilingual:** English/Spanish required
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-spanish-bilingual-scheduling-coordinator-1-hc-talent-bridging
-
-### Japanese Multimedia Content Reviewer (Music)
-- **Company:** Welo Data
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-30
-- **View Job:** https://globalcaribbeans.com/#card-japanese-multimedia-content-reviewer-music-welo-data
-
-### Japanese Multimedia Content Reviewer (Apps/Gaming)
-- **Company:** Welo Data
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-30
-- **View Job:** https://globalcaribbeans.com/#card-japanese-multimedia-content-reviewer-apps-gaming-welo-data
 
 ### Lead Management & Administrative Specialist
 - **Company:** BruntWork
@@ -5791,13 +4348,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-agentic-deployment-manager-lupa
-
-### Session Operations & Coordination Associate
-- **Company:** Athyna
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-session-operations-coordination-associate-athyna
 
 ### Property Tax Title Public Records Researcher
 - **Company:** BruntWork
@@ -5942,13 +4492,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Global
 - **Posted:** 2026-11-23
 - **View Job:** https://globalcaribbeans.com/#card-curriculum-manager-cyber-security-datacamp
-
-### Trading Lead
-- **Company:** Monad
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-23
-- **View Job:** https://globalcaribbeans.com/#card-trading-lead-monad
 
 ### Manager, Product Design
 - **Company:** Carrot
@@ -6134,13 +4677,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-17
 - **View Job:** https://globalcaribbeans.com/#card-creative-pod-manager-remotely-talents-client-confidential
 
-### Drafter (Residential Structural Engineering)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-17
-- **View Job:** https://globalcaribbeans.com/#card-drafter-residential-structural-engineering-bruntwork
-
 ### Construction estimator
 - **Company:** Somewhere
 - **Salary:** Not Disclosed
@@ -6183,303 +4719,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-12
 - **View Job:** https://globalcaribbeans.com/#card-i-don-t-have-the-job-description-to-work-from-please-provide-the-job-description
 
-### B2B Growth & Demand Generation Intern
-- **Company:** Soukmedia
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-b2b-growth-demand-generation-intern-soukmedia
+## Project Management (29 open roles)
 
-### HR & Recruiting Generalist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,300 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-hr-recruiting-generalist-future-opportunities-sagan-recruitment
-
-### Salesforce Administrator & Business Analyst — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-salesforce-administrator-business-analyst-future-opportunities-sagan-recruitment
-
-### Online Community Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-online-community-manager-future-opportunities-sagan-recruitment
-
-### CRM Database Support — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,200 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-crm-database-support-future-opportunities-sagan-recruitment
-
-### Head of Content — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,000 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-head-of-content-future-opportunities-sagan-recruitment
-
-### M&A Analyst — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-m-a-analyst-future-opportunities-sagan-recruitment-2
-
-### Marketing Campaign Execution Assistant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,200 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-marketing-campaign-execution-assistant-future-opportunities-sagan-recruitment
-
-### Print Estimator
-- **Company:** Sagan Recruitment
-- **Salary:** $550 – $1,300 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-print-estimator-sagan-recruitment
-
-### Recovery Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-recovery-specialist-future-opportunities-sagan-recruitment
-
-### Landscape Estimator & Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,650 – $2,400 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-landscape-estimator-coordinator-future-opportunities-sagan-recruitment
-
-### Substation Estimator
-- **Company:** Sagan Recruitment
-- **Salary:** $2,750 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-substation-estimator-sagan-recruitment
-
-### Parts Research and Quoting Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-parts-research-and-quoting-coordinator-sagan-recruitment
-
-### Senior Commercial Leasing Specialist and Manager
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-commercial-leasing-specialist-and-manager-sagan-recruitment
-
-### Real Estate Valuation Analyst — Residential Comps
-- **Company:** Sagan Recruitment
-- **Salary:** $1,450 – $2,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-real-estate-valuation-analyst-residential-comps-sagan-recruitment
-
-### Social Content Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-social-content-coordinator-future-opportunities-sagan-recruitment
-
-### Project Leader — Digital Media
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-project-leader-digital-media-sagan-recruitment
-
-### Procurement and Sourcing Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,400 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-procurement-and-sourcing-specialist-future-opportunities-sagan-recruitment
-
-### Temporary Tax Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-temporary-tax-specialist-sagan-recruitment
-
-### Project Auditor and Documentation Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $750 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-project-auditor-and-documentation-coordinator-sagan-recruitment
-
-### Claims Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-claims-coordinator-sagan-recruitment
-
-### Real Estate Valuation Analyst / Underwriter
-- **Company:** Sagan Recruitment
-- **Salary:** $1,450 – $2,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-real-estate-valuation-analyst-underwriter-sagan-recruitment-2
-
-### Patient Access Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $750 – $1,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-patient-access-specialist-future-opportunities-sagan-recruitment
-
-### M&A Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-m-a-specialist-sagan-recruitment
-
-### Affiliate Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $1,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-affiliate-manager-future-opportunities-sagan-recruitment
-
-### Client Success Manager — Healthcare & RCM
-- **Company:** Sagan Recruitment
-- **Salary:** $3,250 – $4,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-client-success-manager-healthcare-rcm-sagan-recruitment
-
-### Intake Analyst — Invoice & Vendor Operations
-- **Company:** Sagan Recruitment
-- **Salary:** $1,900 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-intake-analyst-invoice-vendor-operations-sagan-recruitment
-
-### Online Ticket Purchasing Assistant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $800 – $1,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-online-ticket-purchasing-assistant-future-opportunities-sagan-recruitment
-
-### Quoting Specialist (Sales Support) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $1,700 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-quoting-specialist-sales-support-future-opportunities-sagan-recruitment
-
-### Operations and Ads Assistant
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-and-ads-assistant-sagan-recruitment
-
-### Project Leader — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,250 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-project-leader-future-opportunities-sagan-recruitment
-
-### Scheduling and Client Communication Assistant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $750 – $1,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-scheduling-and-client-communication-assistant-future-opportunities-sagan-recruit
-
-### M&A Analyst — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,000 – $3,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-m-a-analyst-future-opportunities-sagan-recruitment
-
-### Pricing Analyst — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,700 – $2,400 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-pricing-analyst-future-opportunities-sagan-recruitment
-
-### Collections Support Associate (Part-time) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $800 – $1,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-collections-support-associate-part-time-future-opportunities-sagan-recruitment
-
-### Marketing and Content Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-marketing-and-content-coordinator-sagan-recruitment
-
-### Insurance Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $1,400 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-insurance-coordinator-sagan-recruitment
-
-### Mechanical Product Engineer
-- **Company:** Sagan Recruitment
-- **Salary:** $3,250 – $4,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-mechanical-product-engineer-sagan-recruitment
-
-### Onboarding Coach
-- **Company:** Cloudbeds
+### Project Manager | Scale Army
+- **Company:** Scale Army
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-onboarding-coach-cloudbeds
-
-### Marketing Call Agent
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-marketing-call-agent-bruntwork
-
-### Economist
-- **Company:** Athyna
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-economist-athyna
-
-### Collections Officer – SME Lending
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-collections-officer-sme-lending-bruntwork
-
-## Project Management (42 open roles)
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-project-manager-scale-army-scale-army
 
 ### Forward Deployed Product Manager New Verticals
 - **Company:** Midstream Health
@@ -6677,105 +4924,35 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-12
 - **View Job:** https://globalcaribbeans.com/#card-staff-product-manager-medallion
 
-### Digital Project Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-digital-project-manager-future-opportunities-sagan-recruitment
+## Recruiting (14 open roles)
 
-### Ecommerce Product Manager — Future Opportunities
+### Recruiter (Staffing & Talent Solutions)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-12
+- **View Job:** https://globalcaribbeans.com/#card-recruiter-staffing-talent-solutions-bruntwork
+
+### Remote Recruiter | Scale Army
+- **Company:** Scale Army
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-12
+- **View Job:** https://globalcaribbeans.com/#card-remote-recruiter-scale-army-scale-army
+
+### Recruiter 100% Remote
+- **Company:** WorkBetterNow
+- **Salary:** $1,340 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-recruiter-100-remote-workbetternow
+
+### Healthcare Recruiter
 - **Company:** Sagan Recruitment
-- **Salary:** $4,000 – $4,500 / month
+- **Salary:** $1,250 – $2,000 / month
 - **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-ecommerce-product-manager-future-opportunities-sagan-recruitment
-
-### Maintenance Project Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,280 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-maintenance-project-coordinator-future-opportunities-sagan-recruitment
-
-### Project Leader — Cross-Functional Delivery
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-project-leader-cross-functional-delivery-sagan-recruitment
-
-### Construction Project Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $850 – $1,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-construction-project-coordinator-sagan-recruitment
-
-### Electrical Distribution Project Manager
-- **Company:** Sagan Recruitment
-- **Salary:** $2,250 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-electrical-distribution-project-manager-sagan-recruitment
-
-### Operations Project Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,000 – $4,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-project-manager-future-opportunities-sagan-recruitment-2
-
-### Construction Project Assistant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,200 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-construction-project-assistant-future-opportunities-sagan-recruitment
-
-### Operations Project Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $3,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-project-coordinator-future-opportunities-sagan-recruitment
-
-### Operations Project Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,500 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-project-manager-future-opportunities-sagan-recruitment
-
-### Signage Project Manager
-- **Company:** Sagan Recruitment
-- **Salary:** $1,050 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-signage-project-manager-sagan-recruitment-2
-
-### Roofing Project Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-roofing-project-coordinator-sagan-recruitment
-
-### CEO Strategic Assistant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,000 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-ceo-strategic-assistant-future-opportunities-sagan-recruitment
-
-### Construction Project Manager
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,250 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-construction-project-manager-sagan-recruitment
-
-## Recruiting (20 open roles)
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-healthcare-recruiter-sagan-recruitment
 
 ### Healthcare Recruiter
 - **Company:** Hire With Near
@@ -6827,13 +5004,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-talent-partner-pool-lupa
 
-### Administrative & Recruitment Coordinator VA (Part-time)
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-administrative-recruitment-coordinator-va-part-time-talent-bridging
-
 ### Data Center Recruiter
 - **Company:** Sagan Recruitment
 - **Salary:** $2,750 – $3,500 / month
@@ -6855,77 +5025,42 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-13
 - **View Job:** https://globalcaribbeans.com/#card-hr-specialist-employment-law-compliance-bruntwork
 
-### Talent Acquisition Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-talent-acquisition-specialist-future-opportunities-sagan-recruitment
+## Sales (142 open roles)
 
-### Full-Cycle Recruiter (Sourcing & Interviewing) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,400 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-full-cycle-recruiter-sourcing-interviewing-future-opportunities-sagan-recruitmen
-
-### HR Assistant — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,300 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-hr-assistant-future-opportunities-sagan-recruitment
-
-### Business Research Analyst — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $3,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-business-research-analyst-future-opportunities-sagan-recruitment
-
-### Operations & HR Coordinator — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,200 – $2,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-operations-hr-coordinator-future-opportunities-sagan-recruitment
-
-### Recruiter — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-recruiter-future-opportunities-sagan-recruitment
-
-### Recruitment Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-recruitment-specialist-future-opportunities-sagan-recruitment
-
-### Recruiter – HVAC Sales Positions — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $2,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-recruiter-hvac-sales-positions-future-opportunities-sagan-recruitment
-
-### Sales Recruiter — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $1,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-sales-recruiter-future-opportunities-sagan-recruitment
-
-## Sales (170 open roles)
+### Business Development Representative
+- **Company:** Medallion
+- **Salary:** $80,000 – $100,000 / year
+- **Location:** Remote
+- **Posted:** 2026-12-12
+- **View Job:** https://globalcaribbeans.com/#card-business-development-representative-medallion
 
 ### RevOps Solutions Architect (HubSpot + Salesforce)
 - **Company:** Mappa
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-11
-- **View Job:** https://globalcaribbeans.com/#card-revops-solutions-architect-hubspot-salesforce-mappa-9
+- **View Job:** https://globalcaribbeans.com/#card-revops-solutions-architect-hubspot-salesforce-mappa-10
+
+### B2B Outbound Appointment Setter
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-b2b-outbound-appointment-setter-bruntwork-2
+
+### Partnerships Manager (3 month pilot)
+- **Company:** TestGorilla
+- **Salary:** Not Disclosed
+- **Location:** Americas
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-partnerships-manager-3-month-pilot-testgorilla
+
+### Inside Sales & Project Coordinator
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-inside-sales-project-coordinator-bruntwork
 
 ### Outbound Sales Representative (Real Estate)
 - **Company:** BruntWork
@@ -7034,13 +5169,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-09
 - **View Job:** https://globalcaribbeans.com/#card-short-term-rental-operations-business-development-coordinator-airbnb-bruntwork-2
 
-### Appointment Setter
-- **Company:** Remote Leverage
-- **Salary:** $1,400 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-09
-- **View Job:** https://globalcaribbeans.com/#card-appointment-setter-remote-leverage-4
-
 ### Appointment Setter (Retirement & Life Insurance)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -7083,13 +5211,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-08
 - **View Job:** https://globalcaribbeans.com/#card-appointment-setter-gohighlevel-bruntwork-6
-
-### Appointment Setter (GoHighLevel)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-08
-- **View Job:** https://globalcaribbeans.com/#card-appointment-setter-gohighlevel-bruntwork-5
 
 ### Inside Sales Specialist (Builder Prime)
 - **Company:** BruntWork
@@ -7161,33 +5282,12 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-08
 - **View Job:** https://globalcaribbeans.com/#card-b2b-cold-caller-government-grants-bruntwork
 
-### Sales & Client Experience Coordinator (Events & Photo Booths)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-08
-- **View Job:** https://globalcaribbeans.com/#card-sales-client-experience-coordinator-events-photo-booths-bruntwork
-
-### Sales Development Representative
-- **Company:** Remote Leverage
-- **Salary:** $1,400 – $2,100 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-08
-- **View Job:** https://globalcaribbeans.com/#card-sales-development-representative-remote-leverage-7
-
 ### Appointment Setter/SDR
 - **Company:** Somewhere
 - **Salary:** $1,500 – $2,000 / month
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-08
 - **View Job:** https://globalcaribbeans.com/#card-appointment-setter-sdr-somewhere
-
-### Lead Generation Specialist (Apollo, ZoomInfo)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-07
-- **View Job:** https://globalcaribbeans.com/#card-lead-generation-specialist-apollo-zoominfo-bruntwork
 
 ### Appointment Setter (Life Insurance)
 - **Company:** BruntWork
@@ -7238,13 +5338,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-07
 - **View Job:** https://globalcaribbeans.com/#card-business-development-representative-cybersecurity-bruntwork
-
-### Construction Sales Closer
-- **Company:** Remote Leverage
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-07
-- **View Job:** https://globalcaribbeans.com/#card-construction-sales-closer-remote-leverage
 
 ### Appointment Setter (Life Insurance)
 - **Company:** BruntWork
@@ -7352,13 +5445,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-03
 - **View Job:** https://globalcaribbeans.com/#card-sales-development-representative-healthcare-bruntwork-3
 
-### Appointment Setter
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-02
-- **View Job:** https://globalcaribbeans.com/#card-appointment-setter-bruntwork-12
-
 ### Inside Sales Representative – Partner Acquisition
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -7386,13 +5472,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-sales-development-representative-healthcare-bruntwork-2
-
-### Outbound Sales Development Representative (Events)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-02
-- **View Job:** https://globalcaribbeans.com/#card-outbound-sales-development-representative-events-bruntwork
 
 ### Outbound Sales Representative (Unclaimed Funds Recovery)
 - **Company:** BruntWork
@@ -7739,13 +5818,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-23
 - **View Job:** https://globalcaribbeans.com/#card-appointment-setter-hire-with-near-3
 
-### Lead Generation Specialist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-23
-- **View Job:** https://globalcaribbeans.com/#card-lead-generation-specialist-bruntwork-3
-
 ### Sales Development Representative (Financial Services)
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -7801,13 +5873,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-19
 - **View Job:** https://globalcaribbeans.com/#card-sales-specialist-hire-with-near
-
-### Real Estate Inside Sales Agent (Follow Up Boss)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-real-estate-inside-sales-agent-follow-up-boss-bruntwork
 
 ### Outbound Sales & Appointment Setting Specialist
 - **Company:** BruntWork
@@ -7923,13 +5988,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-16
 - **View Job:** https://globalcaribbeans.com/#card-outbound-business-development-representative-saas-bruntwork
 
-### B2B Appointment Setter
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-16
-- **View Job:** https://globalcaribbeans.com/#card-b2b-appointment-setter-bruntwork-2
-
 ### Account Manager
 - **Company:** Ergeon
 - **Salary:** $8 / hour
@@ -7972,155 +6030,35 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-12
 - **View Job:** https://globalcaribbeans.com/#card-account-manager-placidway
 
-### Sales Representative — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-sales-representative-future-opportunities-sagan-recruitment
+## Software Development (94 open roles)
 
-### Sales Development Representative — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,600 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-sales-development-representative-future-opportunities-sagan-recruitment
-
-### Lead Generation Specialist – Tech / IT Services — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $2,200 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-lead-generation-specialist-tech-it-services-future-opportunities-sagan-recruitme
-
-### Angi Channel Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,800 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-angi-channel-manager-future-opportunities-sagan-recruitment
-
-### Customer Support & Sales Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,200 – $1,700 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-customer-support-sales-specialist-future-opportunities-sagan-recruitment
-
-### Appointment Setter
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-appointment-setter-sagan-recruitment
-
-### Outbound Sales Representative — Physical Products
-- **Company:** Sagan Recruitment
-- **Salary:** $750 – $1,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-outbound-sales-representative-physical-products-sagan-recruitment
-
-### Sales Development Representative — Supply Chain and Hardware
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-sales-development-representative-supply-chain-and-hardware-sagan-recruitment
-
-### Business Development Representative — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-business-development-representative-future-opportunities-sagan-recruitment
-
-### Administrative and Sales Support Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $1,050 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-administrative-and-sales-support-specialist-sagan-recruitment
-
-### Inside Sales Representative — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $850 – $1,600 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-inside-sales-representative-future-opportunities-sagan-recruitment
-
-### Dispatcher & Outbound Sales Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $850 – $1,600 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-dispatcher-outbound-sales-specialist-future-opportunities-sagan-recruitment
-
-### Business Development Representative (BDR) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-business-development-representative-bdr-future-opportunities-sagan-recruitment
-
-### Sales & Lead Generation Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-sales-lead-generation-specialist-future-opportunities-sagan-recruitment
-
-### Sales Development Representative (Email Only) — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-sales-development-representative-email-only-future-opportunities-sagan-recruitme
-
-### Inbound B2C Sales Specialist — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,000 – $1,300 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-inbound-b2c-sales-specialist-future-opportunities-sagan-recruitment
-
-### Walmart E-commerce Channel Manager — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,750 – $3,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-walmart-e-commerce-channel-manager-future-opportunities-sagan-recruitment
-
-### Customer Service & Sales Representative — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,600 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-customer-service-sales-representative-future-opportunities-sagan-recruitment
-
-### Outbound SDR — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,500 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-outbound-sdr-future-opportunities-sagan-recruitment
-
-### Senior Account Executive
-- **Company:** ClassDojo
-- **Salary:** $180,000 – $230,000 / year
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-account-executive-classdojo
-
-### Referral Partnership Manager (Disability Benefits)
-- **Company:** BruntWork
+### AI-Native Full-Stack Developer | Scale Army
+- **Company:** Scale Army
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Bilingual:** English/Spanish required
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-referral-partnership-manager-disability-benefits-bruntwork
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-ai-native-full-stack-developer-scale-army-scale-army
 
-## Software Development (102 open roles)
+### Senior Site Reliability Engineer - Public Cloud
+- **Company:** Canonical
+- **Salary:** Not Disclosed
+- **Location:** Americas
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-senior-site-reliability-engineer-public-cloud-canonical
+
+### E-commerce Front-End Developer
+- **Company:** Sagan Recruitment
+- **Salary:** $2,000 – $2,400 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-e-commerce-front-end-developer-sagan-recruitment
+
+### Backend Developer, Healthcare Automation
+- **Company:** Sagan Recruitment
+- **Salary:** $3,250 – $4,000 / month
+- **Location:** Global
+- **Posted:** 2026-12-11
+- **View Job:** https://globalcaribbeans.com/#card-backend-developer-healthcare-automation-sagan-recruitment
 
 ### Software Developer (Next.js)
 - **Company:** BruntWork
@@ -8752,87 +6690,3 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Remote
 - **Posted:** 2026-11-12
 - **View Job:** https://globalcaribbeans.com/#card-senior-backend-engineer-search-features-apis-sabr-constructor
-
-### Senior React Full-stack Developer
-- **Company:** Lemon.io
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-senior-react-full-stack-developer-lemon-io-3
-
-### Engineering Manager - Realtime
-- **Company:** Supabase
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-engineering-manager-realtime-supabase
-
-### WordPress Developer & Web Publisher — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,000 – $4,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-wordpress-developer-web-publisher-future-opportunities-sagan-recruitment
-
-### Full-Stack Data Products Engineer
-- **Company:** Sagan Recruitment
-- **Salary:** $3,250 – $4,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-12
-- **View Job:** https://globalcaribbeans.com/#card-full-stack-data-products-engineer-sagan-recruitment-2
-
-### QA Analyst — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $1,750 – $2,500 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-qa-analyst-future-opportunities-sagan-recruitment
-
-### Senior Software Engineer, Agent-First — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $5,500 – $6,250 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-software-engineer-agent-first-future-opportunities-sagan-recruitment
-
-### Full Stack Data Products Engineer — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $3,250 – $4,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-full-stack-data-products-engineer-future-opportunities-sagan-recruitment
-
-### Senior Software Engineer – AI Product and Platform
-- **Company:** Sagan Recruitment
-- **Salary:** $4,250 – $5,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-senior-software-engineer-ai-product-and-platform-sagan-recruitment-2
-
-### Full Stack Developer – Mid Level
-- **Company:** Sagan Recruitment
-- **Salary:** $3,250 – $4,000 / month
-- **Location:** Global
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-full-stack-developer-mid-level-sagan-recruitment
-
-### Full-Stack Engineer — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $2,000 – $3,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-full-stack-engineer-future-opportunities-sagan-recruitment
-
-### Technical Lead / Senior Developer — Future Opportunities
-- **Company:** Sagan Recruitment
-- **Salary:** $4,000 – $4,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-technical-lead-senior-developer-future-opportunities-sagan-recruitment
-
-### Cloud Infrastructure Security Engineer
-- **Company:** Athyna
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-11
-- **View Job:** https://globalcaribbeans.com/#card-cloud-infrastructure-security-engineer-athyna
