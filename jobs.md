@@ -2,12 +2,12 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-19T16:46:24Z
+last_updated: 2026-12-19T21:00:34Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**963 active remote jobs** as of 2026-12-19.
+**960 active remote jobs** as of 2026-12-19.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
@@ -1280,7 +1280,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-23
 - **View Job:** https://globalcaribbeans.com/#card-spanish-bilingual-property-management-virtual-assistant-part-time-talent-bridgin
 
-## Customer support (45 open roles)
+## Customer support (46 open roles)
+
+### Unified Support Engineer
+- **Company:** CloudLinux
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-19
+- **View Job:** https://globalcaribbeans.com/#card-unified-support-engineer-cloudlinux
 
 ### Support Associate
 - **Company:** Supabase
@@ -1773,7 +1780,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-20
 - **View Job:** https://globalcaribbeans.com/#card-senior-data-scientist-research-alpaca
 
-## Design and Creative (64 open roles)
+## Design and Creative (63 open roles)
 
 ### Podcast Video Editor and YouTube Producer
 - **Company:** Somewhere
@@ -2216,13 +2223,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-19
 - **View Job:** https://globalcaribbeans.com/#card-product-designer-hired-remoteli
-
-### Shopify Product Listing & Graphic Designer
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-shopify-product-listing-graphic-designer-talent-bridging
 
 ## IT/Engineering (7 open roles)
 
@@ -3323,7 +3323,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-20
 - **View Job:** https://globalcaribbeans.com/#card-digital-marketing-growth-specialist-childcare-bruntwork
 
-## Operations (83 open roles)
+## Operations (82 open roles)
 
 ### Licensing Coordinator
 - **Company:** Duolingo
@@ -3907,14 +3907,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-20
 - **View Job:** https://globalcaribbeans.com/#card-vice-president-public-sector-bitwarden
 
-### Legal Engineering Counsel
-- **Company:** Stedi
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-legal-engineering-counsel-stedi
-
-## Other (114 open roles)
+## Other (112 open roles)
 
 ### Lab Assistant 1 - 69882235569 (Part-time, 3 days a week)
 - **Company:** Somewhere
@@ -4715,21 +4708,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-19
 - **View Job:** https://globalcaribbeans.com/#card-bilingual-leasing-specialist-appfolio-bruntwork
 
-### Personal Lines Insurance Quoting Specialist (Work From Home)
-- **Company:** Persona
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-personal-lines-insurance-quoting-specialist-work-from-home-persona
-
-### Technical Sales Engineer (Networking)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-technical-sales-engineer-networking-bruntwork
-
-## Project Management (30 open roles)
+## Project Management (29 open roles)
 
 ### Principal Product Manager
 - **Company:** ClickHouse
@@ -4933,13 +4912,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-20
 - **View Job:** https://globalcaribbeans.com/#card-client-performance-lead-design-creative-services-hired-remoteli
-
-### Project Manager
-- **Company:** Syner-G
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-project-manager-syner-g
 
 ## Recruiting (18 open roles)
 
@@ -6045,7 +6017,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-20
 - **View Job:** https://globalcaribbeans.com/#card-mergers-and-acquisitions-sales-associate-sagan-recruitment
 
-## Software Development (112 open roles)
+## Software Development (113 open roles)
+
+### Senior Full Stack Software Engineer (C#/.NET and Angular)
+- **Company:** Motorola Solutions
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-19
+- **View Job:** https://globalcaribbeans.com/#card-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions
 
 ### Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu
 - **Company:** Canonical
