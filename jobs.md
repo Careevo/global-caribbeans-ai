@@ -2,12 +2,12 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-19T04:34:46Z
+last_updated: 2026-12-19T11:42:40Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**972 active remote jobs** as of 2026-12-19.
+**969 active remote jobs** as of 2026-12-19.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
@@ -218,7 +218,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-24
 - **View Job:** https://globalcaribbeans.com/#card-demand-generation-manager-athyna
 
-## Accounting/Bookkeeping (100 open roles)
+## Accounting/Bookkeeping (99 open roles)
 
 ### Senior Tax Accountant
 - **Company:** Somewhere
@@ -914,13 +914,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-19
 - **View Job:** https://globalcaribbeans.com/#card-tax-preparer-and-bookkeeper-quickbooks-desktop-bruntwork
-
-### Bookkeeper
-- **Company:** Offshore Launch
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-bookkeeper-offshore-launch
 
 ## Admin (53 open roles)
 
@@ -2348,7 +2341,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-22
 - **View Job:** https://globalcaribbeans.com/#card-corporate-counsel-commercial-carrot
 
-## Online Marketing (145 open roles)
+## Online Marketing (142 open roles)
 
 ### Admin and Marketing Assistant (Home Health)
 - **Company:** BruntWork
@@ -2966,13 +2959,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-06
 - **View Job:** https://globalcaribbeans.com/#card-head-of-global-campaigns-asana
 
-### Social Media Coordinator
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-04
-- **View Job:** https://globalcaribbeans.com/#card-social-media-coordinator-bruntwork
-
 ### Inventory Management & Marketing Assistant
 - **Company:** BruntWork
 - **Salary:** Not Disclosed
@@ -3049,13 +3035,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-performance-marketing-manager-google-ads-meta-ads-bruntwork
-
-### Technical SEO
-- **Company:** Virtual Latinos
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-02
-- **View Job:** https://globalcaribbeans.com/#card-technical-seo-virtual-latinos
 
 ### Global Influencer & Creator Marketing Coordinator | Scale Army
 - **Company:** Scale Army
@@ -3357,13 +3336,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-20
 - **View Job:** https://globalcaribbeans.com/#card-digital-marketing-growth-specialist-childcare-bruntwork
-
-### Social Media Specialist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-social-media-specialist-bruntwork-6
 
 ## Operations (84 open roles)
 
@@ -3963,7 +3935,21 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-19
 - **View Job:** https://globalcaribbeans.com/#card-senior-customer-intelligence-manager-camunda
 
-## Other (112 open roles)
+## Other (114 open roles)
+
+### Lab Assistant 1 - 69882235569 (Part-time, 3 days a week)
+- **Company:** Somewhere
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-19
+- **View Job:** https://globalcaribbeans.com/#card-lab-assistant-1-69882235569-part-time-3-days-a-week-somewhere
+
+### Lab Assistant 2 - 69884588049 (Part-time, 3 days a week)
+- **Company:** Somewhere
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-19
+- **View Job:** https://globalcaribbeans.com/#card-lab-assistant-2-69884588049-part-time-3-days-a-week-somewhere
 
 ### E-commerce Assistant (Shopify)
 - **Company:** BruntWork
@@ -5105,7 +5091,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-data-center-recruiter-sagan-recruitment
 
-## Sales (142 open roles)
+## Sales (140 open roles)
 
 ### Appointment Setter
 - **Company:** BruntWork
@@ -6094,21 +6080,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-19
 - **View Job:** https://globalcaribbeans.com/#card-serviced-accommodation-operator-part-time-growth-partner-base360-ai
 
-### B2B Outbound Sales & Lead Generation Specialist – Automotive Dealerships
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-b2b-outbound-sales-lead-generation-specialist-automotive-dealerships-bruntwork
+## Software Development (113 open roles)
 
-### Cold Caller (Sydney Hospitality)
-- **Company:** BruntWork
+### Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu
+- **Company:** Canonical
 - **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-19
-- **View Job:** https://globalcaribbeans.com/#card-cold-caller-sydney-hospitality-bruntwork
-
-## Software Development (112 open roles)
+- **Location:** Global
+- **Posted:** 2026-12-19
+- **View Job:** https://globalcaribbeans.com/#card-graduate-software-engineer-open-source-and-linux-canonical-ubuntu-canonical-4
 
 ### Senior Cloud Software Engineer - Efficiency Engineering
 - **Company:** ClickHouse
