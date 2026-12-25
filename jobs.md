@@ -2,12 +2,12 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-25T05:17:34Z
+last_updated: 2026-12-25T13:22:09Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**906 active remote jobs** as of 2026-12-25.
+**894 active remote jobs** as of 2026-12-25.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
@@ -1486,7 +1486,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-technical-inside-sales-customer-support-specialist-bruntwork
 
-## Data/Analytics (31 open roles)
+## Data/Analytics (30 open roles)
 
 ### Senior Research Analyst
 - **Company:** Somewhere
@@ -1697,13 +1697,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-senior-analytics-engineer-bi-developer-dbt-sql-power-bi-talmatic
-
-### Data Engineer Associate - Remote Work | REF#308483
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-data-engineer-associate-remote-work-ref-308483-bairesdev
 
 ## Design and Creative (57 open roles)
 
@@ -2213,7 +2206,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-senior-legal-counsel-athyna
 
-## Online Marketing (126 open roles)
+## Online Marketing (127 open roles)
+
+### Content Marketing Manager (AI & Digital Content)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-25
+- **View Job:** https://globalcaribbeans.com/#card-content-marketing-manager-ai-digital-content-bruntwork
 
 ### Digital Marketing Manager
 - **Company:** Kajae
@@ -3098,7 +3098,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-b2b-copywriter-linkedin-email-marketing-bruntwork
 
-## Operations (87 open roles)
+## Operations (85 open roles)
 
 ### Marketing & Executive Operations Assistant – ActiveCampaign, Canva & Xero
 - **Company:** BruntWork
@@ -3702,21 +3702,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-revenue-operations-manager-canonical
 
-### Senior Workday Analyst - Remote work | REF#297702
-- **Company:** BairesDev
+## Other (98 open roles)
+
+### Cabinet Vision Engineer (CNC & Nesting)
+- **Company:** BruntWork
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-senior-workday-analyst-remote-work-ref-297702-bairesdev
-
-### Revenue Operations Analyst
-- **Company:** Augment
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-revenue-operations-analyst-augment
-
-## Other (99 open roles)
+- **Posted:** 2026-12-25
+- **View Job:** https://globalcaribbeans.com/#card-cabinet-vision-engineer-cnc-nesting-bruntwork
 
 ### Senior Video and Audio Editor (Wellness Content)
 - **Company:** BruntWork
@@ -4406,20 +4399,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-wordpress-theme-plugin-developer-steward-web-development
-
-### ROS 2 Robotics Engineer (C/C++) - Remote Work | REF#309105
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-ros-2-robotics-engineer-c-c-remote-work-ref-309105-bairesdev
-
-### Sales & Booking Specialist – Photography & Modelling
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-sales-booking-specialist-photography-modelling-bruntwork
 
 ## Project Management (31 open roles)
 
@@ -5762,7 +5741,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-enterprise-account-executive-federal-canonical
 
-## Software Development (96 open roles)
+## Software Development (87 open roles)
 
 ### Staffing Solution Architect - Remote Work
 - **Company:** BairesDev
@@ -6373,66 +6352,3 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Remote
 - **Posted:** 2026-11-25
 - **View Job:** https://globalcaribbeans.com/#card-vibe-coder-ai-assisted-application-developer-talent-bridging
-
-### Product Security Engineer
-- **Company:** Supabase
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-product-security-engineer-supabase
-
-### C++ Software Developer - Remote Work | REF#308513
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-c-software-developer-remote-work-ref-308513-bairesdev
-
-### C++ Developer + Cryptography - Remote Work | REF#307392
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-c-developer-cryptography-remote-work-ref-307392-bairesdev
-
-### Golang Full Stack Developer - Remote Work | REF#294706
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-golang-full-stack-developer-remote-work-ref-294706-bairesdev
-
-### Security Engineer (Identity) - Remote Work | REF#297521
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-security-engineer-identity-remote-work-ref-297521-bairesdev
-
-### iOS Mobile Developer - Remote Work | REF#307697
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-ios-mobile-developer-remote-work-ref-307697-bairesdev
-
-### Shopify Expert - Remote work | REF#297711
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-shopify-expert-remote-work-ref-297711-bairesdev
-
-### Embedded Engineer - Remote Work | REF#308590
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-embedded-engineer-remote-work-ref-308590-bairesdev
-
-### Python GraphQL Backend Engineer - Remote work | REF#309090
-- **Company:** BairesDev
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-python-graphql-backend-engineer-remote-work-ref-309090-bairesdev
