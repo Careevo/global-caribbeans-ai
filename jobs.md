@@ -2,12 +2,12 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-26T12:41:09Z
+last_updated: 2026-12-26T21:33:20Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**876 active remote jobs** as of 2026-12-26.
+**872 active remote jobs** as of 2026-12-26.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
@@ -169,7 +169,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-28
 - **View Job:** https://globalcaribbeans.com/#card-machine-learning-engineer-hire-with-near
 
-## Accounting/Bookkeeping (95 open roles)
+## Accounting/Bookkeeping (92 open roles)
 
 ### Event Coordinator (Xero)
 - **Company:** BruntWork
@@ -818,27 +818,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-accounting-manager-lupa
-
-### Estimator & Office Administrative VA
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-estimator-office-administrative-va-talent-bridging
-
-### Part-Time (Non-Voice) Bookkeeper (QBO- AR/AP)
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-part-time-non-voice-bookkeeper-qbo-ar-ap-talent-bridging
-
-### Part-Time Bookkeeper (QBO)
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-part-time-bookkeeper-qbo-talent-bridging
 
 ## Admin (37 open roles)
 
@@ -1684,7 +1663,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-29
 - **View Job:** https://globalcaribbeans.com/#card-senior-data-engineer-real-estate-truelogic-software
 
-## Design and Creative (53 open roles)
+## Design and Creative (52 open roles)
 
 ### Video Editor
 - **Company:** Awe Inspired
@@ -2052,13 +2031,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-textile-designer-hired-remoteli-4
 
-### Associate Designer – Baby & Kids Bedding
-- **Company:** Hired Remoteli
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-associate-designer-baby-kids-bedding-hired-remoteli
-
 ## IT/Engineering (4 open roles)
 
 ### SysOps Engineer | Scale Army
@@ -2164,7 +2136,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-senior-legal-counsel-athyna
 
-## Online Marketing (123 open roles)
+## Online Marketing (122 open roles)
 
 ### Marketing Content Specialist - Remote Work
 - **Company:** BairesDev
@@ -3021,14 +2993,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-social-media-content-creator-bruntwork-3
 
-### Performance Marketing Strategist
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-performance-marketing-strategist-talent-bridging
+## Operations (84 open roles)
 
-## Operations (85 open roles)
+### Dispatcher
+- **Company:** WorkBetterNow
+- **Salary:** $1,340 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-26
+- **View Job:** https://globalcaribbeans.com/#card-dispatcher-workbetternow-2
 
 ### Marketing & Executive Operations Assistant – ActiveCampaign, Canva & Xero
 - **Company:** BruntWork
@@ -3617,20 +3589,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-amazon-brand-manager-lupa
-
-### Engineering Team Leader
-- **Company:** Remote
-- **Salary:** $75,450 – $212,150 / year
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-engineering-team-leader-remote
-
-### Revenue Operations Manager
-- **Company:** Canonical
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-revenue-operations-manager-canonical
 
 ## Other (96 open roles)
 
@@ -4535,7 +4493,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-operations-and-project-coordinator-simpro-bruntwork
 
-## Recruiting (15 open roles)
+## Recruiting (16 open roles)
+
+### Human Resources Coordinator
+- **Company:** WorkBetterNow
+- **Salary:** $1,340 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-26
+- **View Job:** https://globalcaribbeans.com/#card-human-resources-coordinator-workbetternow-2
 
 ### Senior HR Generalist
 - **Company:** Assistantly
@@ -4643,7 +4608,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-sr-recruiter-growthub
 
-## Sales (142 open roles)
+## Sales (143 open roles)
+
+### Sales Specialist
+- **Company:** WorkBetterNow
+- **Salary:** $1,340 / month
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-26
+- **View Job:** https://globalcaribbeans.com/#card-sales-specialist-workbetternow-4
 
 ### GTM Manager - Remote Work
 - **Company:** BairesDev
