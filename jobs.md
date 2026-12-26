@@ -2,12 +2,12 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-25T22:37:57Z
+last_updated: 2026-12-26T05:15:20Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**882 active remote jobs** as of 2026-12-25.
+**878 active remote jobs** as of 2026-12-26.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
@@ -169,7 +169,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-28
 - **View Job:** https://globalcaribbeans.com/#card-machine-learning-engineer-hire-with-near
 
-## Accounting/Bookkeeping (93 open roles)
+## Accounting/Bookkeeping (94 open roles)
+
+### Cost Accountant
+- **Company:** Hire With Near
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-26
+- **View Job:** https://globalcaribbeans.com/#card-cost-accountant-hire-with-near
 
 ### Senior Accountant
 - **Company:** BruntWork
@@ -1097,7 +1104,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-administrative-virtual-assistant-talent-bridging
 
-## Customer support (53 open roles)
+## Customer support (52 open roles)
 
 ### Advanced Support Specialist RMS
 - **Company:** Cloudbeds
@@ -1472,13 +1479,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-it-helpdesk-support-specialist-manageengine-bruntwork
 
-### Technical Inside Sales & Customer Support Specialist
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-technical-inside-sales-customer-support-specialist-bruntwork
-
 ## Data/Analytics (29 open roles)
 
 ### Senior Research Analyst
@@ -1684,7 +1684,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-29
 - **View Job:** https://globalcaribbeans.com/#card-senior-data-engineer-real-estate-truelogic-software
 
-## Design and Creative (57 open roles)
+## Design and Creative (54 open roles)
 
 ### Video Editor
 - **Company:** Awe Inspired
@@ -2065,27 +2065,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Global
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-senior-ads-creative-director-performance-app-growth-ling
-
-### Product Designer (Hardlines - lighting, wall art, home decor, and storage & organization)
-- **Company:** Hired Remoteli
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-product-designer-hardlines-lighting-wall-art-home-decor-and-storage-organization-4
-
-### Short-Form Video Editor (After Effects, DaVinci Resolve)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-short-form-video-editor-after-effects-davinci-resolve-bruntwork
-
-### Video Editor
-- **Company:** Somewhere
-- **Salary:** $1,200 – $1,700 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-25
-- **View Job:** https://globalcaribbeans.com/#card-video-editor-somewhere
 
 ## IT/Engineering (4 open roles)
 
@@ -5686,7 +5665,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-vp-of-revenue-athyna
 
-## Software Development (83 open roles)
+## Software Development (82 open roles)
 
 ### Staffing Solution Architect - Remote Work
 - **Company:** BairesDev
@@ -6262,10 +6241,3 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-senior-full-stack-engineer-react-next-js-media-production-truelogic-software
-
-### Engineering Productivity Engineer
-- **Company:** Supabase
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-engineering-productivity-engineer-supabase-2
