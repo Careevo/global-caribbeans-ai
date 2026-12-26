@@ -2,12 +2,12 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-26T05:15:20Z
+last_updated: 2026-12-26T12:41:09Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**878 active remote jobs** as of 2026-12-26.
+**876 active remote jobs** as of 2026-12-26.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
@@ -169,7 +169,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-28
 - **View Job:** https://globalcaribbeans.com/#card-machine-learning-engineer-hire-with-near
 
-## Accounting/Bookkeeping (94 open roles)
+## Accounting/Bookkeeping (95 open roles)
+
+### Event Coordinator (Xero)
+- **Company:** BruntWork
+- **Salary:** Not Disclosed
+- **Location:** LATAM / Caribbean
+- **Posted:** 2026-12-26
+- **View Job:** https://globalcaribbeans.com/#card-event-coordinator-xero-bruntwork
 
 ### Cost Accountant
 - **Company:** Hire With Near
@@ -833,7 +840,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-part-time-bookkeeper-qbo-talent-bridging
 
-## Admin (38 open roles)
+## Admin (37 open roles)
 
 ### Marketing Operations & Administrative Assistant | Scale Army
 - **Company:** Scale Army
@@ -1096,13 +1103,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-window-estimator-vquote-bruntwork
-
-### Administrative Virtual Assistant
-- **Company:** Talent Bridging
-- **Salary:** Not Disclosed
-- **Location:** Remote
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-administrative-virtual-assistant-talent-bridging
 
 ## Customer support (52 open roles)
 
@@ -1684,7 +1684,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-29
 - **View Job:** https://globalcaribbeans.com/#card-senior-data-engineer-real-estate-truelogic-software
 
-## Design and Creative (54 open roles)
+## Design and Creative (53 open roles)
 
 ### Video Editor
 - **Company:** Awe Inspired
@@ -2059,13 +2059,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-associate-designer-baby-kids-bedding-hired-remoteli
 
-### Senior Ads Creative Director, Performance & App Growth
-- **Company:** Ling
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-senior-ads-creative-director-performance-app-growth-ling
-
 ## IT/Engineering (4 open roles)
 
 ### SysOps Engineer | Scale Army
@@ -2171,7 +2164,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-senior-legal-counsel-athyna
 
-## Online Marketing (124 open roles)
+## Online Marketing (123 open roles)
 
 ### Marketing Content Specialist - Remote Work
 - **Company:** BairesDev
@@ -3034,13 +3027,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Remote
 - **Posted:** 2026-11-26
 - **View Job:** https://globalcaribbeans.com/#card-performance-marketing-strategist-talent-bridging
-
-### Junior Creative Strategist
-- **Company:** Growthub
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-junior-creative-strategist-growthub
 
 ## Operations (85 open roles)
 
