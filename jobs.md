@@ -2,18 +2,25 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-27T05:00:13Z
+last_updated: 2026-12-27T12:53:51Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**864 active remote jobs** as of 2026-12-27.
+**862 active remote jobs** as of 2026-12-27.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
 ---
 
-## AI and Automation (22 open roles)
+## AI and Automation (23 open roles)
+
+### Staff Machine Learning Scientist
+- **Company:** Oportun
+- **Salary:** Not Disclosed
+- **Location:** Worldwide
+- **Posted:** 2026-12-27
+- **View Job:** https://globalcaribbeans.com/#card-staff-machine-learning-scientist-oportun
 
 ### NLP Scientist - Remote Work
 - **Company:** BairesDev
@@ -1076,7 +1083,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-window-estimator-vquote-bruntwork
 
-## Customer support (52 open roles)
+## Customer support (51 open roles)
 
 ### Advanced Support Specialist RMS
 - **Company:** Cloudbeds
@@ -1443,13 +1450,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Global
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-technical-support-agent-autods
-
-### IT Helpdesk Support Specialist (ManageEngine)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-27
-- **View Job:** https://globalcaribbeans.com/#card-it-helpdesk-support-specialist-manageengine-bruntwork
 
 ## Data/Analytics (29 open roles)
 
@@ -2965,7 +2965,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-29
 - **View Job:** https://globalcaribbeans.com/#card-social-media-marketer-reddit-x-redgifs-bruntwork
 
-## Operations (83 open roles)
+## Operations (82 open roles)
 
 ### Dispatcher
 - **Company:** WorkBetterNow
@@ -3548,14 +3548,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-sales-operations-project-coordinator-bruntwork
 
-### Operations Manager
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-27
-- **View Job:** https://globalcaribbeans.com/#card-operations-manager-bruntwork-3
-
-## Other (95 open roles)
+## Other (94 open roles)
 
 ### Cabinet Vision Engineer (CNC & Nesting)
 - **Company:** BruntWork
@@ -4224,13 +4217,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-lead-management-administrative-specialist-bruntwork
-
-### Electrical Drafter
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-27
-- **View Job:** https://globalcaribbeans.com/#card-electrical-drafter-bruntwork
 
 ## Project Management (30 open roles)
 
