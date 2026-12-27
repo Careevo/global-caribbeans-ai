@@ -2,12 +2,12 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-26T21:33:20Z
+last_updated: 2026-12-27T05:00:13Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**872 active remote jobs** as of 2026-12-26.
+**864 active remote jobs** as of 2026-12-27.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
@@ -169,7 +169,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-28
 - **View Job:** https://globalcaribbeans.com/#card-machine-learning-engineer-hire-with-near
 
-## Accounting/Bookkeeping (92 open roles)
+## Accounting/Bookkeeping (91 open roles)
 
 ### Event Coordinator (Xero)
 - **Company:** BruntWork
@@ -811,13 +811,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-tax-preparer-accountant-drake-tax-bruntwork
-
-### Accounting Manager
-- **Company:** Lupa
-- **Salary:** $4,500 – $5,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-accounting-manager-lupa
 
 ## Admin (37 open roles)
 
@@ -2136,7 +2129,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-senior-legal-counsel-athyna
 
-## Online Marketing (122 open roles)
+## Online Marketing (119 open roles)
 
 ### Marketing Content Specialist - Remote Work
 - **Company:** BairesDev
@@ -2972,28 +2965,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-29
 - **View Job:** https://globalcaribbeans.com/#card-social-media-marketer-reddit-x-redgifs-bruntwork
 
-### Marketing Manager
-- **Company:** Lupa
-- **Salary:** $2,500 – $3,300 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-marketing-manager-lupa
-
-### Head of Ecommerce Growth
-- **Company:** Lupa
-- **Salary:** $10,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-head-of-ecommerce-growth-lupa
-
-### Social Media Content Creator
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-social-media-content-creator-bruntwork-3
-
-## Operations (84 open roles)
+## Operations (83 open roles)
 
 ### Dispatcher
 - **Company:** WorkBetterNow
@@ -3583,14 +3555,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-operations-manager-bruntwork-3
 
-### Amazon Brand Manager
-- **Company:** Lupa
-- **Salary:** $5,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-amazon-brand-manager-lupa
-
-## Other (96 open roles)
+## Other (95 open roles)
 
 ### Cabinet Vision Engineer (CNC & Nesting)
 - **Company:** BruntWork
@@ -4267,14 +4232,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-electrical-drafter-bruntwork
 
-### Agentic Deployment Manager
-- **Company:** Lupa
-- **Salary:** $4,500 – $5,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-agentic-deployment-manager-lupa
-
-## Project Management (31 open roles)
+## Project Management (30 open roles)
 
 ### Localization Project Manager
 - **Company:** Day Translations
@@ -4486,13 +4444,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-01
 - **View Job:** https://globalcaribbeans.com/#card-product-owner-xsolla-partner-network-xsolla-2
 
-### Operations and Project Coordinator (Simpro)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-26
-- **View Job:** https://globalcaribbeans.com/#card-operations-and-project-coordinator-simpro-bruntwork
-
 ## Recruiting (16 open roles)
 
 ### Human Resources Coordinator
@@ -4608,7 +4559,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-11-30
 - **View Job:** https://globalcaribbeans.com/#card-sr-recruiter-growthub
 
-## Sales (143 open roles)
+## Sales (142 open roles)
 
 ### Sales Specialist
 - **Company:** WorkBetterNow
@@ -5615,13 +5566,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-11-27
 - **View Job:** https://globalcaribbeans.com/#card-sales-support-specialist-education-bruntwork
-
-### VP of Revenue
-- **Company:** Athyna
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-11-27
-- **View Job:** https://globalcaribbeans.com/#card-vp-of-revenue-athyna
 
 ## Software Development (82 open roles)
 
