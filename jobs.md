@@ -2,12 +2,12 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2026-12-31T23:17:49Z
+last_updated: 2027-01-01T06:00:14Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**844 active remote jobs** as of 2026-12-31.
+**837 active remote jobs** as of 2027-01-01.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
@@ -141,7 +141,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-ai-business-automation-specialist-scale-army-scale-army
 
-## Accounting/Bookkeeping (89 open roles)
+## Accounting/Bookkeeping (88 open roles)
 
 ### Accountant (QuickBooks)
 - **Company:** BruntWork
@@ -395,13 +395,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-21
 - **View Job:** https://globalcaribbeans.com/#card-senior-full-charge-bookkeeper-quickbooks-bruntwork
-
-### Property Accountant
-- **Company:** Sagan Recruitment
-- **Salary:** $1,250 – $2,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-20
-- **View Job:** https://globalcaribbeans.com/#card-property-accountant-sagan-recruitment-2
 
 ### Client Billing Coordinator (Oracle Fusion Cloud)
 - **Company:** BruntWork
@@ -768,7 +761,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-senior-cost-accountant-near
 
-## Admin (48 open roles)
+## Admin (47 open roles)
 
 ### Medical Receptionist (EMR Systems)
 - **Company:** BruntWork
@@ -884,13 +877,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Bilingual:** English/Spanish required
 - **Posted:** 2026-12-28
 - **View Job:** https://globalcaribbeans.com/#card-personal-assistant-hire-with-near
-
-### Administrative Assistant
-- **Company:** Remote Leverage
-- **Salary:** $1,400 – $2,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-28
-- **View Job:** https://globalcaribbeans.com/#card-administrative-assistant-remote-leverage-5
 
 ### Marketing Operations & Administrative Assistant | Scale Army
 - **Company:** Scale Army
@@ -1112,7 +1098,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-executive-assistant-hubspot-bruntwork
 
-## Customer support (52 open roles)
+## Customer support (50 open roles)
 
 ### Customer Success Specialist
 - **Company:** BruntWork
@@ -1305,13 +1291,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-21
 - **View Job:** https://globalcaribbeans.com/#card-practice-success-associate-healthtech-somewhere
 
-### Information Technology Support Specialist
-- **Company:** Sagan Recruitment
-- **Salary:** $2,250 – $3,000 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-21
-- **View Job:** https://globalcaribbeans.com/#card-information-technology-support-specialist-sagan-recruitment
-
 ### Bilingual Customer Service Representative
 - **Company:** Sagan Recruitment
 - **Salary:** $800 – $1,000 / month
@@ -1479,13 +1458,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-03
 - **View Job:** https://globalcaribbeans.com/#card-fintech-customer-support-specialist-zendesk-bruntwork
-
-### Customer Success Manager- Apps (m/f/d)
-- **Company:** Kayzen
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-02
-- **View Job:** https://globalcaribbeans.com/#card-customer-success-manager-apps-m-f-d-kayzen
 
 ## Data/Analytics (26 open roles)
 
@@ -2123,7 +2095,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-senior-legal-counsel-athyna
 
-## Online Marketing (121 open roles)
+## Online Marketing (120 open roles)
 
 ### Growth Marketing Manager
 - **Company:** Hire With Near
@@ -2966,14 +2938,14 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-youtube-content-editor-and-strategist-bruntwork
 
-### Social Media Specialist & Video Editor
-- **Company:** BruntWork
+## Operations (77 open roles)
+
+### Operations Coordinator – Nonprofit Organization
+- **Company:** Hired Remoteli
 - **Salary:** Not Disclosed
 - **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-02
-- **View Job:** https://globalcaribbeans.com/#card-social-media-specialist-video-editor-bruntwork
-
-## Operations (76 open roles)
+- **Posted:** 2026-12-31
+- **View Job:** https://globalcaribbeans.com/#card-operations-coordinator-nonprofit-organization-hired-remoteli
 
 ### Patient Intake & CRM Specialist - Salesforce
 - **Company:** BruntWork
@@ -3512,7 +3484,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-construction-cost-engineer-near
 
-## Other (104 open roles)
+## Other (103 open roles)
 
 ### Project Administrator
 - **Company:** Somewhere
@@ -3779,13 +3751,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-21
 - **View Job:** https://globalcaribbeans.com/#card-cad-erp-data-migration-specialist-bruntwork
-
-### Insurance Coordinator
-- **Company:** Sagan Recruitment
-- **Salary:** $3,750 – $4,500 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-20
-- **View Job:** https://globalcaribbeans.com/#card-insurance-coordinator-sagan-recruitment-2
 
 ### Title Examiner
 - **Company:** Sagan Recruitment
@@ -4258,7 +4223,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-market-specialist-quinto
 
-## Project Management (28 open roles)
+## Project Management (27 open roles)
 
 ### Project Coordinator
 - **Company:** BruntWork
@@ -4280,13 +4245,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-30
 - **View Job:** https://globalcaribbeans.com/#card-senior-servicenow-program-manager-remote-work-ref-312743-bairesdev
-
-### Project Manager
-- **Company:** Sagan Recruitment
-- **Salary:** $1,050 – $1,800 / month
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-30
-- **View Job:** https://globalcaribbeans.com/#card-project-manager-sagan-recruitment-4
 
 ### Project Manager
 - **Company:** Somewhere
@@ -5501,7 +5459,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-inbound-appointment-setter-wellness-bruntwork
 
-## Software Development (72 open roles)
+## Software Development (71 open roles)
 
 ### DevOps Engineer
 - **Company:** Sagan Recruitment
@@ -6000,10 +5958,3 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** LATAM / Caribbean
 - **Posted:** 2026-12-02
 - **View Job:** https://globalcaribbeans.com/#card-software-engineer-remote-work-ref-298102-bairesdev
-
-### Software Engineer - Pipelines
-- **Company:** Supabase
-- **Salary:** Not Disclosed
-- **Location:** Global
-- **Posted:** 2026-12-02
-- **View Job:** https://globalcaribbeans.com/#card-software-engineer-pipelines-supabase
