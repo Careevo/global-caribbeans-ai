@@ -2,12 +2,12 @@
 title: Global Caribbeans — Current Remote Job Listings
 description: Live remote job listings curated for Caribbean professionals. Sourced from the Global Caribbeans job board and updated every 6 hours.
 url: https://globalcaribbeans.com/
-last_updated: 2027-01-02T05:30:45Z
+last_updated: 2027-01-02T13:17:38Z
 ---
 
 # Current Remote Job Listings — Global Caribbeans
 
-**789 active remote jobs** as of 2027-01-02.
+**785 active remote jobs** as of 2027-01-02.
 All listings are curated for Caribbean professionals and sourced from companies hiring Worldwide, across the Americas, and in Latin America/Caribbean.
 Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 
@@ -2762,7 +2762,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-04
 - **View Job:** https://globalcaribbeans.com/#card-community-school-leader-marketing-manager-classdojo
 
-## Operations (71 open roles)
+## Operations (70 open roles)
 
 ### Operations Coordinator – Nonprofit Organization
 - **Company:** Hired Remoteli
@@ -3258,14 +3258,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-03
 - **View Job:** https://globalcaribbeans.com/#card-supply-chain-coordinator-work-from-home-persona-2
 
-### Business Operations Manager
-- **Company:** Medallion
-- **Salary:** $140,000 – $170,000 / year
-- **Location:** Remote
-- **Posted:** 2026-12-03
-- **View Job:** https://globalcaribbeans.com/#card-business-operations-manager-medallion
-
-## Other (99 open roles)
+## Other (98 open roles)
 
 ### 68976200804 -Director of Operations
 - **Company:** Somewhere
@@ -3968,13 +3961,6 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-03
 - **View Job:** https://globalcaribbeans.com/#card-bilingual-patient-intake-and-documentation-coordinator-tebra-bruntwork
 
-### AI Executive Leadership Coach
-- **Company:** Arootah
-- **Salary:** $250 – $500 / hour
-- **Location:** Global
-- **Posted:** 2026-12-03
-- **View Job:** https://globalcaribbeans.com/#card-ai-executive-leadership-coach-arootah
-
 ## Project Management (26 open roles)
 
 ### Project Coordinator
@@ -4260,7 +4246,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-05
 - **View Job:** https://globalcaribbeans.com/#card-head-of-talent-constructor
 
-## Sales (128 open roles)
+## Sales (127 open roles)
 
 ### Appointment Setter
 - **Company:** Somewhere
@@ -5162,14 +5148,7 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Posted:** 2026-12-03
 - **View Job:** https://globalcaribbeans.com/#card-sdr-somewhere
 
-### Marketing Operations & Systems Specialist (Salesforce)
-- **Company:** BruntWork
-- **Salary:** Not Disclosed
-- **Location:** LATAM / Caribbean
-- **Posted:** 2026-12-03
-- **View Job:** https://globalcaribbeans.com/#card-marketing-operations-systems-specialist-salesforce-bruntwork
-
-## Software Development (64 open roles)
+## Software Development (63 open roles)
 
 ### Web Developer (AI-Powered Platforms)
 - **Company:** BruntWork
@@ -5612,10 +5591,3 @@ Listings auto-expire after 30 days. This file is regenerated every 6 hours.
 - **Location:** Global
 - **Posted:** 2026-12-03
 - **View Job:** https://globalcaribbeans.com/#card-detection-response-lead-supabase
-
-### Site Reliability Engineer - SWE
-- **Company:** RevenueCat
-- **Salary:** $230,000 / year
-- **Location:** Global
-- **Posted:** 2026-12-03
-- **View Job:** https://globalcaribbeans.com/#card-site-reliability-engineer-swe-revenuecat
